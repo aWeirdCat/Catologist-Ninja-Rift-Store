@@ -406,11 +406,11 @@ let currentPaletteMode = 'refined';
     function getBpPrice(season, tier) {
       const isMaxed = tier === "Maxed";
       if (season === 22) {
-        return isMaxed ? 61.00 : 41.00;
+        return isMaxed ? 65.00 : 44.00;
       } else if (season >= 12 && season <= 21) {
-        return isMaxed ? 31.00 : 21.00;
+        return isMaxed ? 33.00 : 22.00;
       } else {
-        return isMaxed ? 16.00 : 11.00;
+        return isMaxed ? 17.00 : 12.00;
       }
     }
 
