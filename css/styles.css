@@ -26,7 +26,7 @@ body {
   border: 1px solid #23232b;
   background: #111116;
   color: #9393a2;
-  transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: background-color 150ms cubic-bezier(0.22, 1, 0.36, 1), border-color 150ms cubic-bezier(0.22, 1, 0.36, 1), color 150ms cubic-bezier(0.22, 1, 0.36, 1);
   user-select: none;
   cursor: pointer;
 }
@@ -34,32 +34,28 @@ body {
   color: #ffffff;
   background: #181820;
   border-color: #353542;
-  transform: translateY(-1px);
 }
 .tab-btn .dot-indicator {
   width: 0.38rem;
   height: 0.38rem;
   border-radius: 9999px;
   opacity: 0.45;
-  transition: all 0.22s ease-in-out;
+  transition: opacity 150ms ease-in-out;
 }
 .tab-btn.active .dot-indicator {
   opacity: 1;
-  transform: scale(1.3);
-  filter: drop-shadow(0 0 3px currentColor);
 }
 
-/* Subtle Glassmorphism Card Glows */
+/* Quiet Graphite Catalog Card */
 .catalog-card {
   position: relative;
   background: #121217;
   border: 1px solid #23232b;
-  border-radius: 1rem;
-  transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+  border-radius: 0.875rem;
+  transition: border-color 150ms cubic-bezier(0.22, 1, 0.36, 1), background-color 150ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 .catalog-card:hover {
-  border-color: #32323e;
-  transform: translateY(-1px);
+  border-color: #353542;
 }
 
 /* Custom scrollbar for modals & preview */

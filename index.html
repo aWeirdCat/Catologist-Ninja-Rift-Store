@@ -40,26 +40,23 @@
 <body class="min-h-screen flex flex-col font-sans pb-48 sm:pb-36 selection:bg-zinc-800 selection:text-white">
 
   <!-- ================= TOP HEADER ================= -->
-  <header class="sticky top-0 z-40 bg-[#09090c]/85 backdrop-blur-xl border-b border-surface-border/80 px-4 py-3">
+  <header class="sticky top-0 z-40 bg-[#09090c]/95 backdrop-blur-md border-b border-zinc-800/80 px-4 py-3">
     <div class="max-w-5xl mx-auto flex items-center justify-between gap-3">
       <div class="flex items-center gap-2.5">
-        <span class="relative flex h-2.5 w-2.5">
-          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-          <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500 shadow-[0_0_10px_rgba(16,185,129,0.9)]"></span>
-        </span>
+        <span class="inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
         <div class="flex flex-col">
-          <h1 id="txt-store-title" class="text-xs sm:text-sm font-bold tracking-wider text-white uppercase flex items-center gap-1.5">
+          <h1 id="txt-store-title" class="text-sm font-semibold tracking-tight text-white flex items-center gap-2">
             Catologist's Store
-            <span class="hidden md:inline-block px-1.5 py-0.2 rounded text-[9px] font-mono font-medium tracking-normal bg-zinc-800/80 text-zinc-400 border border-zinc-700/50">v2.5</span>
+            <span class="hidden md:inline-block px-1.5 py-0.5 rounded text-[10px] font-mono font-normal bg-zinc-900 text-zinc-400 border border-zinc-800">v2.5</span>
           </h1>
         </div>
       </div>
       
-      <div class="flex items-center gap-2.5">
+      <div class="flex items-center gap-2">
         <!-- Fulfilment Badge -->
-        <div class="hidden sm:flex items-center gap-2 px-3 py-1 rounded-full bg-[#111116] border border-zinc-800 text-[11px] text-zinc-300 shadow-sm">
-          <span class="text-zinc-400 font-medium" id="txt-badge-label">Normal Fulfilment:</span>
-          <span class="font-semibold text-emerald-400 tracking-tight" id="txt-badge-val">5 – 30 Minutes</span>
+        <div class="hidden sm:flex items-center gap-2 px-3 py-1 rounded-lg bg-[#111116] border border-zinc-800 text-xs text-zinc-300">
+          <span class="text-zinc-400" id="txt-badge-label">Normal Fulfilment:</span>
+          <span class="font-medium text-emerald-400 tabular-nums" id="txt-badge-val">5 – 30 Minutes</span>
         </div>
 
         <!-- Palette Preset Switcher -->
@@ -68,9 +65,9 @@
           onclick="cyclePaletteMode()" 
           id="btn-palette"
           title="Toggle color palette mode (Refined / Eye-Care / Vivid)"
-          class="flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#111116] hover:bg-[#181820] border border-zinc-700/80 text-[11px] font-mono text-zinc-300 transition shadow-sm active:scale-95">
-          <span class="text-zinc-500 font-normal">PALETTE:</span>
-          <span id="current-palette-text" class="font-bold text-violet-300 tracking-wide">REFINED</span>
+          class="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#111116] hover:bg-[#181820] border border-zinc-800 text-xs text-zinc-300 transition-colors">
+          <span class="text-zinc-500">Theme:</span>
+          <span id="current-palette-text" class="font-medium text-zinc-200">Refined</span>
         </button>
 
         <!-- Store Announcement Button -->
@@ -78,8 +75,12 @@
           type="button" 
           onclick="openAnnouncementModal()" 
           title="Store Announcement & Notices"
-          class="flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#111116] hover:bg-[#181820] border border-zinc-700/80 text-[11px] font-mono text-zinc-300 transition shadow-sm active:scale-95">
-          <span class="text-rose-400">📢</span>
+          class="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#111116] hover:bg-[#181820] border border-zinc-800 text-xs text-zinc-300 transition-colors">
+          <svg class="w-3.5 h-3.5 text-zinc-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="16" x2="12" y2="12"></line>
+            <line x1="12" y1="8" x2="12.01" y2="8"></line>
+          </svg>
           <span class="hidden sm:inline" id="txt-header-notice-btn">Notice</span>
         </button>
 
@@ -88,9 +89,9 @@
           type="button" 
           onclick="toggleLanguage()" 
           id="btn-lang"
-          class="flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#111116] hover:bg-[#181820] border border-zinc-700/80 text-[11px] font-mono text-zinc-300 transition shadow-sm active:scale-95">
-          <span class="text-zinc-500 font-normal">LANG:</span>
-          <span id="current-lang-text" class="font-bold text-white tracking-wide">ENG</span>
+          class="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#111116] hover:bg-[#181820] border border-zinc-800 text-xs text-zinc-300 transition-colors">
+          <span class="text-zinc-500">Lang:</span>
+          <span id="current-lang-text" class="font-medium text-white">ENG</span>
         </button>
       </div>
     </div>
@@ -149,24 +150,24 @@
     </div>
 
     <!-- BLACK FRIDAY SALE BANNER -->
-    <div id="first-time-banner" class="mt-2 mb-3 p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-emerald-950/40 via-[#111116] to-[#121217] border border-emerald-500/30 shadow-[0_0_24px_rgba(16,185,129,0.06)] space-y-3">
+    <div id="first-time-banner" class="mt-2 mb-4 p-4 sm:p-5 rounded-xl bg-[#111116] border border-zinc-800 space-y-3">
       <div class="flex flex-wrap items-center justify-between gap-2">
-        <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold tracking-wider bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 uppercase" id="txt-event-tag">
-          BLACK FRIDAY SALE
+        <span class="px-2.5 py-0.5 rounded-md text-[11px] font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/20" id="txt-event-tag">
+          Black Friday Sale
         </span>
-        <span class="text-[11px] font-mono text-emerald-300/90 font-medium" id="txt-event-limit-note">1 BF = Black Friday ticket (in-game reward exchange)</span>
+        <span class="text-xs font-mono text-zinc-400 tabular-nums" id="txt-event-limit-note">1 BF = Black Friday ticket (in-game reward exchange)</span>
       </div>
-      <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-mono">
-        <div class="px-3 py-2 rounded-xl bg-zinc-950/70 border border-emerald-500/20 flex items-center justify-between">
-          <span class="text-zinc-300">Buy <strong class="text-white">RM203</strong></span>
-          <span class="text-emerald-400 font-bold">FREE 450 Tokens</span>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-mono tabular-nums">
+        <div class="px-3.5 py-2.5 rounded-lg bg-[#0c0c10] border border-zinc-800/80 flex items-center justify-between">
+          <span class="text-zinc-400">Buy <strong class="text-white font-medium">RM 203</strong></span>
+          <span class="text-emerald-400 font-medium">Free 450 Tokens</span>
         </div>
-        <div class="px-3 py-2 rounded-xl bg-zinc-950/70 border border-emerald-500/20 flex items-center justify-between">
-          <span class="text-zinc-300">Buy <strong class="text-white">RM305</strong></span>
-          <span class="text-emerald-400 font-bold">FREE 900 Tokens</span>
+        <div class="px-3.5 py-2.5 rounded-lg bg-[#0c0c10] border border-zinc-800/80 flex items-center justify-between">
+          <span class="text-zinc-400">Buy <strong class="text-white font-medium">RM 305</strong></span>
+          <span class="text-emerald-400 font-medium">Free 900 Tokens</span>
         </div>
       </div>
-      <p class="text-[11px] text-zinc-400 leading-relaxed font-normal" id="txt-event-announcement">
+      <p class="text-xs text-zinc-400 leading-relaxed" id="txt-event-announcement">
         Tokens &amp; Market Coins categories are temporarily disabled during Black Friday.
       </p>
     </div>
@@ -278,7 +279,7 @@
     </div>
 
     <!-- ARENA BANNER -->
-    <div id="arena-banner" class="hidden mt-2 mb-3 p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-indigo-950/40 via-[#111116] to-[#121217] border border-indigo-500/35 shadow-[0_0_24px_rgba(99,102,241,0.08)]">
+    <div id="arena-banner" class="hidden mt-2 mb-4 p-4 sm:p-5 rounded-xl bg-[#111116] border border-zinc-800">
       <div class="flex items-center justify-between gap-2 mb-2.5">
         <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold tracking-wider bg-indigo-500/15 text-indigo-400 border border-indigo-500/30 uppercase" id="txt-arena-tag">
           Ninja Arena Packs
@@ -338,7 +339,7 @@
     </div>
 
     <!-- EMBLEM BANNER 1 -->
-    <div id="emblem-banner" class="hidden mt-2 mb-3 p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-amber-950/40 via-[#111116] to-[#121217] border border-amber-500/35 shadow-[0_0_24px_rgba(245,158,11,0.08)]">
+    <div id="emblem-banner" class="hidden mt-2 mb-4 p-4 sm:p-5 rounded-xl bg-[#111116] border border-zinc-800">
       <div class="flex items-center justify-between gap-2 mb-2.5">
         <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold tracking-wider bg-amber-500/15 text-amber-400 border border-amber-500/30 uppercase" id="txt-emblem-tag">
           Emblem & Emblem+ Perks
@@ -395,7 +396,7 @@
     </div>
 
     <!-- LEVEL UP BANNER 1 (WITH PREVIEW TIP) -->
-    <div id="levelup-banner-desc" class="hidden mt-2 mb-3 p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-pink-950/30 via-[#111116] to-[#121217] border border-pink-500/25 shadow-sm">
+    <div id="levelup-banner-desc" class="hidden mt-2 mb-4 p-4 sm:p-5 rounded-xl bg-[#111116] border border-zinc-800">
       <div class="flex items-center justify-between gap-2 mb-2">
         <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold tracking-wider bg-pink-500/15 text-pink-300 border border-pink-500/25 uppercase" id="txt-lv-rewards-tag">
           Level Up Packages
@@ -530,7 +531,7 @@
 
     <!-- BATTLEPASS TIER PICKER & BANNER -->
     <div id="bp-customizer" class="hidden mb-3 space-y-3">
-      <div id="bp-rewards-banner" class="p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-rose-950/30 via-[#111116] to-[#121217] border border-rose-500/25 shadow-sm">
+      <div id="bp-rewards-banner" class="p-4 sm:p-5 rounded-xl bg-[#111116] border border-zinc-800">
         <div class="flex items-center justify-between gap-2 mb-2">
           <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold tracking-wider bg-rose-500/15 text-rose-300 border border-rose-500/25 uppercase" id="txt-bp-rewards-tag">
             Battlepass Rewards Info
