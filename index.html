@@ -110,14 +110,14 @@
       <div class="flex items-center md:justify-center gap-2 overflow-x-auto no-scrollbar py-1" id="category-tabs">
         <button type="button" onclick="switchCategory('first-time')" class="tab-btn active" data-cat="first-time">
           <span class="dot-indicator bg-emerald-400" id="dot-first-time"></span>
-          <span id="txt-cat-deals">Deals</span>
+          <span id="txt-cat-deals">Black Friday</span>
         </button>
-        <button type="button" onclick="switchCategory('token')" class="tab-btn" data-cat="token">
-          <span class="dot-indicator bg-sky-400" id="dot-token"></span>
+        <button type="button" disabled class="tab-btn opacity-40 cursor-not-allowed pointer-events-none" data-cat="token" title="Disabled during Black Friday">
+          <span class="dot-indicator bg-zinc-500" id="dot-token"></span>
           <span>Tokens</span>
         </button>
-        <button type="button" onclick="switchCategory('marketcoins')" class="tab-btn" data-cat="marketcoins">
-          <span class="dot-indicator bg-violet-400" id="dot-marketcoins"></span>
+        <button type="button" disabled class="tab-btn opacity-40 cursor-not-allowed pointer-events-none" data-cat="marketcoins" title="Disabled during Black Friday">
+          <span class="dot-indicator bg-zinc-500" id="dot-marketcoins"></span>
           <span>Market Coins</span>
         </button>
         <button type="button" onclick="switchCategory('clan')" class="tab-btn" data-cat="clan">
@@ -148,16 +148,26 @@
       </div>
     </div>
 
-    <!-- 1ST TIME BUYER SALE BANNER -->
-    <div id="first-time-banner" class="mt-2 mb-3 p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-emerald-950/40 via-[#111116] to-[#121217] border border-emerald-500/30 shadow-[0_0_24px_rgba(16,185,129,0.06)]">
-      <div class="flex items-center justify-between gap-2 mb-2">
+    <!-- BLACK FRIDAY SALE BANNER -->
+    <div id="first-time-banner" class="mt-2 mb-3 p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-emerald-950/40 via-[#111116] to-[#121217] border border-emerald-500/30 shadow-[0_0_24px_rgba(16,185,129,0.06)] space-y-3">
+      <div class="flex flex-wrap items-center justify-between gap-2">
         <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold tracking-wider bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 uppercase" id="txt-event-tag">
-          First-Time Buyer Sale (25% OFF)
+          BLACK FRIDAY SALE
         </span>
-        <span class="text-[11px] font-mono text-zinc-400 font-medium" id="txt-event-limit-note">Limit: 1 per package</span>
+        <span class="text-[11px] font-mono text-emerald-300/90 font-medium" id="txt-event-limit-note">1 BF = Black Friday ticket (in-game reward exchange)</span>
       </div>
-      <p class="text-xs sm:text-[13px] text-zinc-300 leading-relaxed font-normal" id="txt-event-announcement">
-        During this event, for every and only FIRST purchase of the following packages, players will get 25% off Discount.
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-mono">
+        <div class="px-3 py-2 rounded-xl bg-zinc-950/70 border border-emerald-500/20 flex items-center justify-between">
+          <span class="text-zinc-300">Buy <strong class="text-white">RM203</strong></span>
+          <span class="text-emerald-400 font-bold">FREE 450 Tokens</span>
+        </div>
+        <div class="px-3 py-2 rounded-xl bg-zinc-950/70 border border-emerald-500/20 flex items-center justify-between">
+          <span class="text-zinc-300">Buy <strong class="text-white">RM305</strong></span>
+          <span class="text-emerald-400 font-bold">FREE 900 Tokens</span>
+        </div>
+      </div>
+      <p class="text-[11px] text-zinc-400 leading-relaxed font-normal" id="txt-event-announcement">
+        Tokens &amp; Market Coins categories are temporarily disabled during Black Friday.
       </p>
     </div>
 
@@ -558,7 +568,7 @@
               </div>
               <div class="min-w-0">
                 <div class="text-xs font-bold text-white tracking-tight leading-tight">Normal Tier</div>
-                <div class="text-[9.5px] text-zinc-400 leading-tight truncate mt-0.5">Standard Pass (from RM 12)</div>
+                <div class="text-[9.5px] text-zinc-400 leading-tight truncate mt-0.5">Standard Pass (RM 44)</div>
               </div>
             </div>
           </button>
@@ -577,7 +587,7 @@
                   <span>Maxed Tier</span>
                   <span class="text-[8px] font-mono font-bold px-1 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30">MAX</span>
                 </div>
-                <div class="text-[9.5px] text-zinc-400 leading-tight truncate mt-0.5">Instant Max Lv (from RM 17)</div>
+                <div class="text-[9.5px] text-zinc-400 leading-tight truncate mt-0.5">Instant Max Lv (RM 66)</div>
               </div>
             </div>
           </button>
@@ -735,7 +745,7 @@
     <!-- MOBILE QUICK CATEGORY BAR (ALL 9 CATEGORIES - NO SWIPE) -->
     <div class="sm:hidden border-b border-zinc-800/80 bg-[#0c0c11]/90 px-1 py-1">
       <div class="grid grid-cols-9 gap-0.5 text-center items-center" id="mobile-bottom-tabs">
-        <!-- 1. Deals -->
+        <!-- 1. Black Friday -->
         <button 
           type="button" 
           onclick="switchCategory('first-time')" 
@@ -744,15 +754,15 @@
           <svg class="w-4 h-4 mb-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path>
           </svg>
-          <span class="text-[9px] font-semibold leading-tight truncate w-full">Deals</span>
+          <span class="text-[9px] font-semibold leading-tight truncate w-full">Black Friday</span>
         </button>
 
-        <!-- 2. Tokens -->
+        <!-- 2. Tokens (Disabled) -->
         <button 
           type="button" 
-          onclick="switchCategory('token')" 
+          disabled
           data-mcat="token"
-          class="mobile-nav-btn py-1 px-0.5 flex flex-col items-center justify-center rounded-lg transition active:scale-90 text-zinc-400 hover:text-white">
+          class="mobile-nav-btn py-1 px-0.5 flex flex-col items-center justify-center rounded-lg text-zinc-600 opacity-40 cursor-not-allowed pointer-events-none">
           <svg class="w-4 h-4 mb-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="12" cy="12" r="9"></circle>
             <path d="M14.8 9A2 2 0 0 0 13 8h-2a2 2 0 0 0 0 4h2a2 2 0 0 1 0 4h-2a2 2 0 0 1-1.8-1"></path>
@@ -761,12 +771,12 @@
           <span class="text-[9px] font-medium leading-tight truncate w-full">Token</span>
         </button>
 
-        <!-- 3. Coins -->
+        <!-- 3. Coins (Disabled) -->
         <button 
           type="button" 
-          onclick="switchCategory('marketcoins')" 
+          disabled
           data-mcat="marketcoins"
-          class="mobile-nav-btn py-1 px-0.5 flex flex-col items-center justify-center rounded-lg transition active:scale-90 text-zinc-400 hover:text-white">
+          class="mobile-nav-btn py-1 px-0.5 flex flex-col items-center justify-center rounded-lg text-zinc-600 opacity-40 cursor-not-allowed pointer-events-none">
           <svg class="w-4 h-4 mb-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
             <ellipse cx="12" cy="7" rx="8" ry="4"></ellipse>
             <path d="M4 7v6c0 2.21 3.58 4 8 4s8-1.79 8-4V7"></path>

@@ -219,11 +219,16 @@ let currentPaletteMode = 'refined';
     }
 
     function switchCategory(cat) {
+      if (cat === "token" || cat === "marketcoins") return;
       currentCategory = cat;
       const palette = PALETTE_CONFIGS[currentPaletteMode];
 
       document.querySelectorAll(".tab-btn").forEach(btn => {
         const btnCat = btn.dataset.cat;
+        if (btnCat === "token" || btnCat === "marketcoins") {
+          btn.className = "tab-btn opacity-40 cursor-not-allowed pointer-events-none";
+          return;
+        }
         if (btnCat === cat) {
           btn.className = `tab-btn ${palette.tabs[cat]}`;
           btn.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
@@ -247,6 +252,10 @@ let currentPaletteMode = 'refined';
 
       document.querySelectorAll(".mobile-nav-btn").forEach(btn => {
         const mcat = btn.dataset.mcat;
+        if (mcat === "token" || mcat === "marketcoins") {
+          btn.className = "mobile-nav-btn py-1 px-0.5 flex flex-col items-center justify-center rounded-lg text-zinc-600 opacity-40 cursor-not-allowed pointer-events-none";
+          return;
+        }
         if (mcat === cat) {
           const activeStyle = catColorMap[cat] || 'text-white bg-zinc-800 border border-zinc-700';
           btn.className = `mobile-nav-btn py-1 px-0.5 flex flex-col items-center justify-center rounded-lg transition active:scale-90 font-bold shadow-sm ${activeStyle}`;
@@ -404,14 +413,7 @@ let currentPaletteMode = 'refined';
     }
 
     function getBpPrice(season, tier) {
-      const isMaxed = tier === "Maxed";
-      if (season === 22) {
-        return isMaxed ? 65.00 : 44.00;
-      } else if (season >= 12 && season <= 21) {
-        return isMaxed ? 33.00 : 22.00;
-      } else {
-        return isMaxed ? 17.00 : 12.00;
-      }
+      return tier === "Maxed" ? 66.00 : 44.00;
     }
 
     function buildBattlepassGrid() {
@@ -845,6 +847,18 @@ let currentPaletteMode = 'refined';
             ? `<span class="text-[9px] font-mono font-bold px-1.5 py-0.2 rounded-full bg-rose-500/20 text-rose-300 border border-rose-500/40">${bpTier}</span> <span class="text-[9px] font-mono font-medium px-1.5 py-0.2 rounded-full bg-zinc-800 text-zinc-400 border border-zinc-700/60">${I18N[currentLang].limit1Badge}</span>`
             : (item.limit === 1 ? `<span class="text-[9px] font-mono font-medium px-1.5 py-0.2 rounded-full bg-zinc-800 text-zinc-400 border border-zinc-700/60">${I18N[currentLang].limit1Badge}</span>` : ''));
 
+        const itemPriceColor = item.id.startsWith("bf-tk-")
+          ? "text-sky-400"
+          : (item.id.startsWith("bf-mc-")
+            ? "text-violet-400"
+            : priceColor);
+
+        const itemAddBtnStyle = item.id.startsWith("bf-tk-")
+          ? "bg-sky-600 hover:bg-sky-500 text-white shadow-sm shadow-sky-950/30"
+          : (item.id.startsWith("bf-mc-")
+            ? "bg-violet-600 hover:bg-violet-500 text-white shadow-sm shadow-violet-950/30"
+            : addBtnStyle);
+
         row.innerHTML = `
           <div class="flex items-start justify-between gap-2">
             <div class="flex-1 min-w-0 pr-1.5">
@@ -856,7 +870,7 @@ let currentPaletteMode = 'refined';
             </div>
 
             <div class="text-right shrink-0">
-              <div class="text-xs sm:text-[13px] font-bold font-mono ${priceColor} tracking-tight">
+              <div class="text-xs sm:text-[13px] font-bold font-mono ${itemPriceColor} tracking-tight">
                 RM ${currentItemPrice.toFixed(2)}
               </div>
               ${item.oldPrice ? `<div class="text-[10px] text-zinc-500 line-through font-mono">RM ${item.oldPrice.toFixed(2)}</div>` : ''}
@@ -897,7 +911,7 @@ let currentPaletteMode = 'refined';
                 <button 
                   type="button" 
                   onclick="handleItemAddToCart('${item.id}', ${isBattlepass})"
-                  class="px-3.5 py-1.5 rounded-xl active:scale-95 text-xs font-semibold transition ${addBtnStyle}">
+                  class="px-3.5 py-1.5 rounded-xl active:scale-95 text-xs font-semibold transition ${itemAddBtnStyle}">
                   ${otherEmblemInCart ? I18N[currentLang].switchBtn : '+ Add'}
                 </button>
               ` : `
@@ -1301,6 +1315,18 @@ let currentPaletteMode = 'refined';
         const item = cart[id];
         const row = document.createElement("div");
         row.className = "flex items-center justify-between p-3 rounded-xl bg-[#17171e] border border-zinc-800 text-xs";
+        const itemPriceColor = item.id.startsWith("bf-tk-")
+          ? "text-sky-400"
+          : (item.id.startsWith("bf-mc-")
+            ? "text-violet-400"
+            : priceColor);
+
+        const itemAddBtnStyle = item.id.startsWith("bf-tk-")
+          ? "bg-sky-600 hover:bg-sky-500 text-white shadow-sm shadow-sky-950/30"
+          : (item.id.startsWith("bf-mc-")
+            ? "bg-violet-600 hover:bg-violet-500 text-white shadow-sm shadow-violet-950/30"
+            : addBtnStyle);
+
         row.innerHTML = `
           <div class="min-w-0 pr-2">
             <div class="font-semibold text-white tracking-tight truncate">${item.name}</div>
