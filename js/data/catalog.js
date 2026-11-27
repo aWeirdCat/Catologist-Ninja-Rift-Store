@@ -2,14 +2,14 @@
     const CATALOG = [
       /* BLACK FRIDAY / SPECIAL PACKAGES */
       { id: "pkg-halloween", category: "first-time", name: "Halloween Package", desc: "2 Kinjutsu, Weapon, Back Item, Outfit, Hairstyle, Accessory & Bag of Candy", price: 44.00, oldPrice: null, limit: 99, tokens: 0 },
-      { id: "bf-tk-a", category: "first-time", name: "Tokens Pack A (Black Friday)", desc: "36,000 Tokens + 100 Rolls + 25 BF Tickets + Code (+450 Free Tokens)", price: 203.00, oldPrice: null, limit: 99, tokens: 36450 },
-      { id: "bf-tk-b", category: "first-time", name: "Tokens Pack B (Black Friday)", desc: "17,000 Tokens + 40 Rolls + 13 BF Tickets + Code", price: 102.00, oldPrice: null, limit: 99, tokens: 17000 },
-      { id: "bf-tk-c", category: "first-time", name: "Tokens Pack C (Black Friday)", desc: "6,500 Tokens + 20 Rolls + 5 BF Tickets + Code", price: 44.00, oldPrice: null, limit: 99, tokens: 6500 },
+      { id: "bf-tk-a", category: "first-time", name: "Tokens Pack A (Black Friday)", desc: "36,000 Tokens + 100 Stamina Rolls + 25 BF Tickets + Code (+450 Free Tokens)", price: 203.00, oldPrice: null, limit: 99, tokens: 36450 },
+      { id: "bf-tk-b", category: "first-time", name: "Tokens Pack B (Black Friday)", desc: "17,000 Tokens + 40 Stamina Rolls + 13 BF Tickets + Code", price: 102.00, oldPrice: null, limit: 99, tokens: 17000 },
+      { id: "bf-tk-c", category: "first-time", name: "Tokens Pack C (Black Friday)", desc: "6,500 Tokens + 20 Stamina Rolls + 5 BF Tickets + Code", price: 44.00, oldPrice: null, limit: 99, tokens: 6500 },
       { id: "bf-tk-d", category: "first-time", name: "Tokens Pack D (Black Friday)", desc: "3,200 Tokens + 3 BF Tickets + Code", price: 23.00, oldPrice: null, limit: 99, tokens: 3200 },
       { id: "bf-tk-e", category: "first-time", name: "Tokens Pack E (Black Friday)", desc: "450 Tokens + 1 BF Ticket", price: 5.00, oldPrice: null, limit: 99, tokens: 450 },
-      { id: "bf-mc-a", category: "first-time", name: "Market Coins Pack A (Black Friday)", desc: "36,000 Market Coins + 100 Rolls + 25 BF Tickets + Code (+450 Free Tokens)", price: 203.00, oldPrice: null, limit: 99, tokens: 36450 },
-      { id: "bf-mc-b", category: "first-time", name: "Market Coins Pack B (Black Friday)", desc: "17,000 Market Coins + 40 Rolls + 13 BF Tickets + Code", price: 102.00, oldPrice: null, limit: 99, tokens: 17000 },
-      { id: "bf-mc-c", category: "first-time", name: "Market Coins Pack C (Black Friday)", desc: "6,500 Market Coins + 20 Rolls + 5 BF Tickets + Code", price: 44.00, oldPrice: null, limit: 99, tokens: 6500 },
+      { id: "bf-mc-a", category: "first-time", name: "Market Coins Pack A (Black Friday)", desc: "36,000 Market Coins + 100 Stamina Rolls + 25 BF Tickets + Code (+450 Free Tokens)", price: 203.00, oldPrice: null, limit: 99, tokens: 36450 },
+      { id: "bf-mc-b", category: "first-time", name: "Market Coins Pack B (Black Friday)", desc: "17,000 Market Coins + 40 Stamina Rolls + 13 BF Tickets + Code", price: 102.00, oldPrice: null, limit: 99, tokens: 17000 },
+      { id: "bf-mc-c", category: "first-time", name: "Market Coins Pack C (Black Friday)", desc: "6,500 Market Coins + 20 Stamina Rolls + 5 BF Tickets + Code", price: 44.00, oldPrice: null, limit: 99, tokens: 6500 },
       { id: "bf-mc-d", category: "first-time", name: "Market Coins Pack D (Black Friday)", desc: "3,200 Market Coins + 3 BF Tickets + Code", price: 23.00, oldPrice: null, limit: 99, tokens: 3200 },
       { id: "bf-mc-e", category: "first-time", name: "Market Coins Pack E (Black Friday)", desc: "450 Market Coins + 1 BF Ticket", price: 5.00, oldPrice: null, limit: 99, tokens: 450 },
 
