@@ -37,9 +37,9 @@
       { id: "ar-lg", category: "arena", name: "Large Arena Pack", desc: "1,400 Arena Energy Capsules + 150 Big Energy Capsules + Arena Capsule Upgrade (+50 Energy) + Pet", price: 203.00, oldPrice: null, limit: 99, tokens: 0 },
 
       /* EMBLEMS */
-      { id: "em-1", category: "emblem", name: "Free -> Emblem", desc: "", price: 23.00, oldPrice: null, limit: 1, tokens: 2200 },
-      { id: "em-2", category: "emblem", name: "Emblem -> Emblem+", desc: "", price: 23.00, oldPrice: null, limit: 1, tokens: 0 },
-      { id: "em-3", category: "emblem", name: "Free -> Emblem+", desc: "", price: 44.00, oldPrice: null, limit: 1, tokens: 2200 },
+      { id: "em-1", category: "emblem", name: "Free -> Emblem", desc: "", price: 44.00, oldPrice: null, limit: 1, tokens: 2200 },
+      { id: "em-2", category: "emblem", name: "Emblem -> Emblem+", desc: "", price: 44.00, oldPrice: null, limit: 1, tokens: 0 },
+      { id: "em-3", category: "emblem", name: "Free -> Emblem+", desc: "", price: 88.00, oldPrice: null, limit: 1, tokens: 2200 },
 
       /* BATTLEPASS PACKAGES (SEASONS 1 - 22) */
       { id: "bp-s1", category: "battlepass", bpSeason: 1, name: "Battlepass Season 1", desc: "", price: 44.00, oldPrice: null, limit: 1, tokens: 255 },
