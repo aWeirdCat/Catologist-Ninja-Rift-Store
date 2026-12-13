@@ -1277,15 +1277,32 @@ let currentPaletteMode = 'refined';
         totalPrice += cart[id].price * cart[id].qty;
       }
 
+      const USD_TO_MYR_RATE = 4.50;
+      const usdApprox = (totalPrice / USD_TO_MYR_RATE).toFixed(2);
+      const formattedTotal = window.showUsdRef
+        ? `RM ${totalPrice.toFixed(2)} · ${usdApprox} USD`
+        : `RM ${totalPrice.toFixed(2)}`;
+
       document.getElementById("cart-item-count-badge").innerText = `${totalQty} item${totalQty === 1 ? '' : 's'}`;
-      document.getElementById("cart-subtotal").innerText = `RM ${totalPrice.toFixed(2)}`;
+      document.getElementById("cart-subtotal").innerText = formattedTotal;
       document.getElementById("drawer-count-pill").innerText = totalQty;
-      document.getElementById("drawer-total-amount").innerText = `RM ${totalPrice.toFixed(2)}`;
+      document.getElementById("drawer-total-amount").innerText = formattedTotal;
 
       if (currentCategory === "battlepass") {
         buildBattlepassGrid();
         syncBattlepassUI();
       }
+    }
+
+    window.showUsdRef = false;
+    function toggleCurrency() {
+      window.showUsdRef = !window.showUsdRef;
+      const el = document.getElementById("current-currency-text");
+      if (el) {
+        el.innerText = window.showUsdRef ? "MYR + USD" : "MYR";
+      }
+      if (typeof updateCartUI === "function") updateCartUI();
+      showToast(window.showUsdRef ? "Showing approximate USD reference (1 USD = RM 4.50)" : "Showing MYR only");
     }
 
     function toggleCartDrawer() {
