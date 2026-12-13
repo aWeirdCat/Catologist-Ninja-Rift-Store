@@ -1044,5 +1044,100 @@
             stats: "Halloween 2025 Limited Bonus"
           }
         ]
+      },
+      "pkg-thanksgiving": {
+        level: 80,
+        title: "Thanksgiving Package",
+        tokens: 0,
+        items: [
+          {
+            type: "Skill",
+            name: "Kinjutsu: Demonic Snake Ritual",
+            rarity: "Kinjutsu",
+            rarityColor: "text-amber-300 border-amber-500/40 bg-amber-950/30",
+            icon: "🐍",
+            imgKey: "thanksgiving_skill1",
+            image: "",
+            desc: "Inflicts 'Petrify' and 'Internal Injury' onto the target for 3 turns. Reduces target's HP and CP by 600 for 3 turns.",
+            stats: "Level 1 • 600 Damage • 10 CP • CD 15"
+          },
+          {
+            type: "Skill",
+            name: "Blood of Demonic Snake",
+            rarity: "Passive Skill",
+            rarityColor: "text-indigo-400 border-indigo-500/40 bg-indigo-950/30",
+            icon: "🩸",
+            imgKey: "thanksgiving_skill2",
+            image: "",
+            desc: "Grants user full immunity to Poison. Poisons target's 3% HP with every successful weapon attack for 2 turns.",
+            stats: "Level 1 • 0 Damage • 0 CP • CD 0"
+          },
+          {
+            type: "Weapon",
+            name: "Demonic Snake Sword",
+            rarity: "Weapon",
+            rarityColor: "text-rose-400 border-rose-500/40 bg-rose-950/20",
+            icon: "🗡️",
+            imgKey: "thanksgiving_weapon",
+            image: "",
+            desc: "Increases user's accuracy by 40%. Poisons target's 10% HP with every successful weapon attack for 2 turns.",
+            stats: "Level 80 • 480 Damage • +40% Accuracy"
+          },
+          {
+            type: "Back Item",
+            name: "Demonic Snake Wings",
+            rarity: "Back Item",
+            rarityColor: "text-sky-400 border-sky-500/40 bg-sky-950/20",
+            icon: "🪽",
+            imgKey: "thanksgiving_back",
+            image: "",
+            desc: "Increases user's accuracy by 5%. Poisons target's 3% HP with every successful weapon attack for 2 turns.",
+            stats: "Level 1 • +5% Accuracy • 3% Poison (2T)"
+          },
+          {
+            type: "Accessory",
+            name: "Demonic Snake Orb",
+            rarity: "Accessory",
+            rarityColor: "text-teal-400 border-teal-500/40 bg-teal-950/20",
+            icon: "🔮",
+            imgKey: "thanksgiving_accessory",
+            image: "",
+            desc: "Increases user's accuracy by 4%. Poisons target's 1% HP with every successful weapon attack for 2 turns.",
+            stats: "Level 1 • +4% Accuracy • 1% Poison (2T)"
+          },
+          {
+            type: "Hairstyle",
+            name: "Demonic Snake Style (Male Hairstyle)",
+            rarity: "Hairstyle",
+            rarityColor: "text-pink-400 border-pink-500/40 bg-pink-950/20",
+            icon: "💇",
+            imgKey: "thanksgiving_hair_m",
+            image: "",
+            desc: "No description available.",
+            stats: ""
+          },
+          {
+            type: "Hairstyle",
+            name: "Demonic Snake Style (Female Hairstyle)",
+            rarity: "Hairstyle",
+            rarityColor: "text-pink-400 border-pink-500/40 bg-pink-950/20",
+            icon: "💇‍♀️",
+            imgKey: "thanksgiving_hair_f",
+            image: "",
+            desc: "No description available.",
+            stats: ""
+          },
+          {
+            type: "Clothing",
+            name: "Demonic Snake Charmer",
+            rarity: "Exclusive Outfit",
+            rarityColor: "text-purple-400 border-purple-500/40 bg-purple-950/20",
+            icon: "🥋",
+            imgKey: "thanksgiving_clothing",
+            image: "",
+            desc: "Increases user's accuracy by 1%. Poisons target's 1% HP with every successful weapon attack for 2 turns.",
+            stats: "+1% Accuracy • 1% Poison (2T)"
+          }
+        ]
       }
     };

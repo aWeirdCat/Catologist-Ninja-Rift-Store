@@ -25,6 +25,16 @@
       "halloween_clothing": "assets/starter-pack/halloween/halloween_clothing.png",
       "halloween_candy_bag": "assets/starter-pack/halloween/halloween_candy_bag.png",
 
+      // --- Thanksgiving Package ---
+      "thanksgiving_skill1": "assets/starter-pack/thanksgiving/skill_1572.png",
+      "thanksgiving_skill2": "assets/starter-pack/thanksgiving/skill_4017.png",
+      "thanksgiving_weapon": "assets/starter-pack/thanksgiving/wpn_1825.png",
+      "thanksgiving_back": "assets/starter-pack/thanksgiving/back_940.png",
+      "thanksgiving_accessory": "assets/starter-pack/thanksgiving/accessory_385.png",
+      "thanksgiving_hair_m": "assets/starter-pack/thanksgiving/hair_553_0.png",
+      "thanksgiving_hair_f": "assets/starter-pack/thanksgiving/hair_553_1.png",
+      "thanksgiving_clothing": "assets/starter-pack/thanksgiving/set_1486_0.png",
+
       // --- Lv20 Starter Pack ---
       "lv20_skill": "assets/starter-pack/lvl-20/lv20_skill.png",
       "lv20_weapon": "assets/starter-pack/lvl-20/lv20_weapon.png",

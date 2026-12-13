@@ -1146,11 +1146,11 @@ let currentPaletteMode = 'refined';
 
       // Quick add button inside modal
       const inCart = cart[pkgId] && cart[pkgId].qty > 0;
-      const isHalloween = pkgId === 'pkg-halloween';
+      const isSpecialPkg = pkgId === 'pkg-halloween' || pkgId === 'pkg-thanksgiving';
       quickAddBtn.innerText = inCart ? "✓ In Order List" : "+ Add to Order";
       quickAddBtn.className = inCart 
         ? "flex-1 sm:flex-none px-5 py-2.5 rounded-xl bg-emerald-600 text-white text-xs font-bold transition shadow-sm"
-        : (isHalloween 
+        : (isSpecialPkg 
             ? "flex-1 sm:flex-none px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 active:scale-95 text-white text-xs font-bold transition shadow-[0_0_15px_rgba(16,185,129,0.3)]"
             : "flex-1 sm:flex-none px-5 py-2.5 rounded-xl bg-pink-600 hover:bg-pink-500 active:scale-95 text-white text-xs font-bold transition shadow-[0_0_15px_rgba(236,72,153,0.3)]");
 
@@ -1315,17 +1315,6 @@ let currentPaletteMode = 'refined';
         const item = cart[id];
         const row = document.createElement("div");
         row.className = "flex items-center justify-between p-3 rounded-xl bg-[#17171e] border border-zinc-800 text-xs";
-        const itemPriceColor = item.id.startsWith("bf-tk-")
-          ? "text-sky-400"
-          : (item.id.startsWith("bf-mc-")
-            ? "text-violet-400"
-            : priceColor);
-
-        const itemAddBtnStyle = item.id.startsWith("bf-tk-")
-          ? "bg-sky-600 hover:bg-sky-500 text-white shadow-sm shadow-sky-950/30"
-          : (item.id.startsWith("bf-mc-")
-            ? "bg-violet-600 hover:bg-violet-500 text-white shadow-sm shadow-violet-950/30"
-            : addBtnStyle);
 
         row.innerHTML = `
           <div class="min-w-0 pr-2">
