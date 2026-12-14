@@ -902,10 +902,11 @@ let currentPaletteMode = 'refined';
 
         const inlinePkgGridHtml = showInlinePkgGrid ? `
           <div class="grid grid-cols-4 gap-1.5 mt-1.5">
-            ${pkgItems.map(sub => {
+            ${pkgItems.map((sub, idx) => {
               if (sub.isArrow) {
                 return `<div class="flex items-center justify-center text-zinc-400 font-mono font-bold text-sm select-none">=&gt;</div>`;
               }
+              const tooltipAlign = idx % 4 === 0 ? 'left-0' : (idx % 4 === 3 ? 'right-0' : 'left-1/2 -translate-x-1/2');
               const customImgSrc = (sub.imgKey && typeof CUSTOM_ITEM_IMAGES !== 'undefined' && CUSTOM_ITEM_IMAGES[sub.imgKey]) ? CUSTOM_ITEM_IMAGES[sub.imgKey] : (sub.image || "");
               const safeName = (sub.name || '').replace(/"/g, '&quot;');
               const nameQtyMatch = !sub.qty && sub.name ? sub.name.match(/(?:[x×]\s*(\d+)|(\d+)\s*[x×])/i) : null;
@@ -919,7 +920,7 @@ let currentPaletteMode = 'refined';
                     ${mediaHtml}
                   </div>
                   ${subQty > 1 ? `<span class="absolute bottom-0.5 right-0.5 px-1 rounded bg-black/80 text-[8px] font-mono font-bold text-white">x${subQty}</span>` : ''}
-                  <div class="item-tooltip absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-56 p-2.5 rounded-xl bg-zinc-950/95 border border-zinc-700/80 shadow-2xl text-left backdrop-blur-md">
+                  <div class="item-tooltip absolute bottom-full ${tooltipAlign} mb-2 w-56 p-2.5 rounded-xl bg-zinc-950/95 border border-zinc-700/80 shadow-2xl text-left backdrop-blur-md">
                     <div class="flex items-center justify-between gap-1.5 mb-1">
                       <span class="text-[11px] font-bold text-white leading-tight">${sub.name || ''}</span>
                       ${sub.rarity ? `<span class="shrink-0 px-1.5 py-0.5 rounded text-[9px] font-semibold border ${sub.rarityColor || 'text-zinc-300 border-zinc-700 bg-zinc-900'}">${sub.rarity}</span>` : ''}
@@ -1981,14 +1982,6 @@ let activeQrProvider = "maybank";
       }
     }
 
-    const ENABLED_CATEGORIES = ['first-time', 'clan', 'arena', 'emblem', 'battlepass', 'levelup', 'bots'];
-
-    function stepCategory(dir) {
-      const idx = ENABLED_CATEGORIES.indexOf(currentCategory);
-      const nextIdx = (idx + dir + ENABLED_CATEGORIES.length) % ENABLED_CATEGORIES.length;
-      switchCategory(ENABLED_CATEGORIES[nextIdx]);
-    }
-
     function toggleMobileCatMenu() {
       const menu = document.getElementById('mobile-cat-menu');
       if (menu) menu.classList.toggle('hidden');
@@ -2004,36 +1997,3 @@ let activeQrProvider = "maybank";
       const bar = document.getElementById('mobile-cat-bar');
       if (bar && !bar.contains(e.target)) closeMobileCatMenu();
     });
-
-    // Swipe left/right on mobile to switch category tabs
-    (function initMobileSwipeTabs() {
-      let touchStartX = 0;
-      let touchStartY = 0;
-      let ignoreSwipe = false;
-
-      document.addEventListener('touchstart', (e) => {
-        if (e.touches.length !== 1 || window.innerWidth >= 640) {
-          ignoreSwipe = true;
-          return;
-        }
-        // Ignore if a modal is open or touch started inside an input/scrollable container
-        const hasOpenModal = document.querySelector('.fixed.inset-0:not(.hidden)');
-        if (hasOpenModal || e.target.closest('input, textarea, select, .overflow-x-auto')) {
-          ignoreSwipe = true;
-          return;
-        }
-        ignoreSwipe = false;
-        touchStartX = e.touches[0].clientX;
-        touchStartY = e.touches[0].clientY;
-      }, { passive: true });
-
-      document.addEventListener('touchend', (e) => {
-        if (ignoreSwipe || e.changedTouches.length !== 1) return;
-        const dx = e.changedTouches[0].clientX - touchStartX;
-        const dy = e.changedTouches[0].clientY - touchStartY;
-        if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) {
-          closeMobileCatMenu();
-          stepCategory(dx < 0 ? 1 : -1);
-        }
-      }, { passive: true });
-    })();
