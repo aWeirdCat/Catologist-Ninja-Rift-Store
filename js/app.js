@@ -223,6 +223,27 @@ let currentPaletteMode = 'refined';
       currentCategory = cat;
       const palette = PALETTE_CONFIGS[currentPaletteMode];
 
+      // Update mobile category bar label & dot
+      const mobileCatMeta = {
+        'first-time': { label: 'Black Friday', dot: 'bg-emerald-400' },
+        'clan': { label: 'Clan', dot: 'bg-teal-400' },
+        'arena': { label: 'Arena', dot: 'bg-indigo-400' },
+        'emblem': { label: 'Emblems', dot: 'bg-amber-400' },
+        'battlepass': { label: 'Battlepass', dot: 'bg-rose-400' },
+        'levelup': { label: 'Level Up', dot: 'bg-pink-400' },
+        'bots': { label: 'Bots', dot: 'bg-red-500' }
+      };
+      const mLabel = document.getElementById('mobile-cat-label');
+      const mDot = document.getElementById('mobile-cat-dot');
+      if (mLabel && mobileCatMeta[cat]) mLabel.textContent = mobileCatMeta[cat].label;
+      if (mDot && mobileCatMeta[cat]) mDot.className = `w-2 h-2 rounded-full ${mobileCatMeta[cat].dot}`;
+      document.querySelectorAll('.mobile-menu-item').forEach(el => {
+        const active = el.dataset.mobileCat === cat;
+        el.classList.toggle('bg-zinc-800/80', active);
+        el.classList.toggle('text-white', active);
+        el.classList.toggle('text-zinc-300', !active);
+      });
+
       document.querySelectorAll(".tab-btn").forEach(btn => {
         const btnCat = btn.dataset.cat;
         if (btnCat === "token" || btnCat === "marketcoins") {
@@ -859,6 +880,59 @@ let currentPaletteMode = 'refined';
             ? "bg-violet-600 hover:bg-violet-500 text-white shadow-sm shadow-violet-950/30"
             : addBtnStyle);
 
+        const showInlinePkgGrid = !isBattlepass
+          && typeof LEVEL_UP_DATA !== 'undefined'
+          && LEVEL_UP_DATA[item.id]
+          && Array.isArray(LEVEL_UP_DATA[item.id].items);
+
+        const pkgData = showInlinePkgGrid ? LEVEL_UP_DATA[item.id] : null;
+        const pkgTokens = pkgData && pkgData.tokens ? pkgData.tokens : 0;
+        const pkgItems = pkgData ? [
+          ...(pkgTokens > 0 ? [{
+            name: `${pkgTokens.toLocaleString()} Tokens`,
+            qty: pkgTokens,
+            imgKey: "token_coin",
+            icon: "🪙",
+            rarity: "Currency",
+            rarityColor: "text-amber-300 border-amber-500/40 bg-amber-950/50",
+            desc: "In-game Tokens included in this package."
+          }] : []),
+          ...pkgData.items
+        ] : [];
+
+        const inlinePkgGridHtml = showInlinePkgGrid ? `
+          <div class="grid grid-cols-4 gap-1.5 mt-1.5">
+            ${pkgItems.map(sub => {
+              if (sub.isArrow) {
+                return `<div class="flex items-center justify-center text-zinc-400 font-mono font-bold text-sm select-none">=&gt;</div>`;
+              }
+              const customImgSrc = (sub.imgKey && typeof CUSTOM_ITEM_IMAGES !== 'undefined' && CUSTOM_ITEM_IMAGES[sub.imgKey]) ? CUSTOM_ITEM_IMAGES[sub.imgKey] : (sub.image || "");
+              const safeName = (sub.name || '').replace(/"/g, '&quot;');
+              const nameQtyMatch = !sub.qty && sub.name ? sub.name.match(/(?:[x×]\s*(\d+)|(\d+)\s*[x×])/i) : null;
+              const subQty = sub.qty || (nameQtyMatch ? parseInt(nameQtyMatch[1] || nameQtyMatch[2], 10) : 0);
+              const mediaHtml = customImgSrc && customImgSrc.trim().length > 5
+                ? `<img src="${customImgSrc}" alt="${safeName}" loading="lazy" class="w-full h-full object-contain p-0.5 group-hover:scale-105 transition-transform duration-150" onerror="if (this.src.endsWith('.png')) { this.src = this.src.replace(/\\.png$/, '.jpeg'); } else if (this.src.endsWith('.jpeg')) { this.src = this.src.replace(/\\.jpeg$/, '.jpg'); } else { this.onerror=null; this.parentElement.innerHTML='<span class=\\'text-lg\\'>${sub.icon || '🎁'}</span>'; }" />`
+                : `<span class="text-lg">${sub.icon || '🎁'}</span>`;
+              return `
+                <div tabindex="0" class="item-slot relative aspect-square rounded-lg bg-zinc-900/90 border border-zinc-800 hover:border-emerald-500/60 flex items-center justify-center transition group cursor-default">
+                  <div class="w-full h-full overflow-hidden rounded-lg flex items-center justify-center">
+                    ${mediaHtml}
+                  </div>
+                  ${subQty > 1 ? `<span class="absolute bottom-0.5 right-0.5 px-1 rounded bg-black/80 text-[8px] font-mono font-bold text-white">x${subQty}</span>` : ''}
+                  <div class="item-tooltip absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-56 p-2.5 rounded-xl bg-zinc-950/95 border border-zinc-700/80 shadow-2xl text-left backdrop-blur-md">
+                    <div class="flex items-center justify-between gap-1.5 mb-1">
+                      <span class="text-[11px] font-bold text-white leading-tight">${sub.name || ''}</span>
+                      ${sub.rarity ? `<span class="shrink-0 px-1.5 py-0.5 rounded text-[9px] font-semibold border ${sub.rarityColor || 'text-zinc-300 border-zinc-700 bg-zinc-900'}">${sub.rarity}</span>` : ''}
+                    </div>
+                    ${sub.desc ? `<div class="text-[10px] text-zinc-300 leading-snug">${sub.desc}</div>` : ''}
+                    ${sub.stats ? `<div class="mt-1.5 pt-1 border-t border-zinc-800 text-[9px] font-mono text-emerald-400">${sub.stats}</div>` : ''}
+                  </div>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        ` : '';
+
         row.innerHTML = `
           <div class="flex items-start justify-between gap-2">
             <div class="flex-1 min-w-0 pr-1.5">
@@ -877,8 +951,10 @@ let currentPaletteMode = 'refined';
             </div>
           </div>
 
-          <div class="flex items-center ${isLevelUp || isBattlepass ? 'justify-between' : 'justify-end'} gap-2 pt-2 border-t border-zinc-800/40">
-            ${isLevelUp ? `
+          ${inlinePkgGridHtml}
+
+          <div class="flex items-center ${(isLevelUp && !showInlinePkgGrid) || isBattlepass ? 'justify-between' : 'justify-end'} gap-2 pt-2 border-t border-zinc-800/40">
+            ${isLevelUp && !showInlinePkgGrid ? `
               <!-- Level Up / Deal Package Preview Button -->
               <button 
                 type="button" 
@@ -1216,6 +1292,16 @@ let currentPaletteMode = 'refined';
         if (!talent && item.desc) {
           const m = item.desc.match(/([\d,]+)\s*(?:Talent\s*Points|TP)/i);
           if (m) talent = parseInt(m[1].replace(/,/g, ''), 10) || 0;
+        }
+        if (typeof LEVEL_UP_DATA !== 'undefined' && LEVEL_UP_DATA[item.id] && Array.isArray(LEVEL_UP_DATA[item.id].items)) {
+          LEVEL_UP_DATA[item.id].items.forEach(sub => {
+            const subText = `${sub.desc || ''} ${sub.stats || ''}`;
+            const m = subText.match(/([\d,]+)\s*(?:Talent\s*Points?|TP)/i);
+            if (m) {
+              const perItemTp = parseInt(m[1].replace(/,/g, ''), 10) || 0;
+              talent += perItemTp * (sub.qty || 1);
+            }
+          });
         }
 
         let senjutsu = item.senjutsuPoints || 0;
@@ -1894,3 +1980,60 @@ let activeQrProvider = "maybank";
         modal.classList.add("hidden");
       }
     }
+
+    const ENABLED_CATEGORIES = ['first-time', 'clan', 'arena', 'emblem', 'battlepass', 'levelup', 'bots'];
+
+    function stepCategory(dir) {
+      const idx = ENABLED_CATEGORIES.indexOf(currentCategory);
+      const nextIdx = (idx + dir + ENABLED_CATEGORIES.length) % ENABLED_CATEGORIES.length;
+      switchCategory(ENABLED_CATEGORIES[nextIdx]);
+    }
+
+    function toggleMobileCatMenu() {
+      const menu = document.getElementById('mobile-cat-menu');
+      if (menu) menu.classList.toggle('hidden');
+    }
+
+    function closeMobileCatMenu() {
+      const menu = document.getElementById('mobile-cat-menu');
+      if (menu) menu.classList.add('hidden');
+    }
+
+    // Close mobile category menu when tapping outside
+    document.addEventListener('click', (e) => {
+      const bar = document.getElementById('mobile-cat-bar');
+      if (bar && !bar.contains(e.target)) closeMobileCatMenu();
+    });
+
+    // Swipe left/right on mobile to switch category tabs
+    (function initMobileSwipeTabs() {
+      let touchStartX = 0;
+      let touchStartY = 0;
+      let ignoreSwipe = false;
+
+      document.addEventListener('touchstart', (e) => {
+        if (e.touches.length !== 1 || window.innerWidth >= 640) {
+          ignoreSwipe = true;
+          return;
+        }
+        // Ignore if a modal is open or touch started inside an input/scrollable container
+        const hasOpenModal = document.querySelector('.fixed.inset-0:not(.hidden)');
+        if (hasOpenModal || e.target.closest('input, textarea, select, .overflow-x-auto')) {
+          ignoreSwipe = true;
+          return;
+        }
+        ignoreSwipe = false;
+        touchStartX = e.touches[0].clientX;
+        touchStartY = e.touches[0].clientY;
+      }, { passive: true });
+
+      document.addEventListener('touchend', (e) => {
+        if (ignoreSwipe || e.changedTouches.length !== 1) return;
+        const dx = e.changedTouches[0].clientX - touchStartX;
+        const dy = e.changedTouches[0].clientY - touchStartY;
+        if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+          closeMobileCatMenu();
+          stepCategory(dx < 0 ? 1 : -1);
+        }
+      }, { passive: true });
+    })();

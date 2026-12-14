@@ -14,6 +14,13 @@
       "lv10_pet": "assets/starter-pack/lvl-10/lv10_pet.png",        // Mini Taiko
       "lv10_jutsu_pill": "assets/starter-pack/lvl-10/lv10_jutsu_pill.png", // Jutsu Pill Bag X5
       "token_coin": "assets/icons/token_coin.png",
+      "emblem_plus": "assets/icons/emblem_plus.png",
+      "normal_emblem": "assets/icons/normal_emblem.png",
+      "market_coin": "assets/icons/market_coin.png",
+      "stamina_roll": "assets/icons/Stamina_roll.png",
+      "twin_stamina_roll": "assets/icons/twin_stamina_roll.png",
+      "black_friday_ticket": "assets/icons/black_friday_ticket.png",
+      "clan_upgrade_capsule": "assets/icons/clan_upgrade_capsule.png",
 
       // --- Halloween Package ---
       "halloween_skill1": "assets/starter-pack/halloween/halloween_skill1.png",
@@ -21,6 +28,7 @@
       "halloween_weapon": "assets/starter-pack/halloween/halloween_weapon.png",
       "halloween_back": "assets/starter-pack/halloween/halloween_back.png",
       "halloween_hairstyle": "assets/starter-pack/halloween/halloween_hairstyle.png",
+      "halloween_hairstyle2": "assets/starter-pack/halloween/halloween_hairstyle2.png",
       "halloween_accessory": "assets/starter-pack/halloween/halloween_accessory.png",
       "halloween_clothing": "assets/starter-pack/halloween/halloween_clothing.png",
       "halloween_candy_bag": "assets/starter-pack/halloween/halloween_candy_bag.png",

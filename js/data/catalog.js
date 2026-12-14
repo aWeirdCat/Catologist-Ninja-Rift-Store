@@ -1,8 +1,8 @@
 /* ---------------- CATALOG DATA ---------------- */
     const CATALOG = [
       /* BLACK FRIDAY / SPECIAL PACKAGES */
-      { id: "pkg-halloween", category: "first-time", name: "Halloween Package", desc: "2 Kinjutsu, Weapon, Back Item, Outfit, Hairstyle, Accessory & Bag of Candy", price: 44.00, oldPrice: null, limit: 99, tokens: 0 },
-      { id: "pkg-thanksgiving", category: "first-time", name: "Thanksgiving Package", desc: "2 Skills, Weapon, Back Item, Accessory, Male & Female Hairstyles & Clothing", price: 44.00, oldPrice: null, limit: 99, tokens: 0 },
+      { id: "pkg-halloween", category: "first-time", name: "Halloween Package", desc: "2 Kinjutsu, Weapon, Back Item, Outfit, Male & Female Hairstyles, Accessory & Bag of Candy", price: 44.00, oldPrice: null, limit: 99, tokens: 0 },
+      { id: "pkg-thanksgiving", category: "first-time", name: "Thanksgiving Package", desc: "2 Skills, Weapon, Back Item, Accessory, Male & Female Hairstyles, Clothing & Bag of Candy", price: 44.00, oldPrice: null, limit: 99, tokens: 0 },
       { id: "bf-tk-a", category: "first-time", name: "Tokens Pack A (Black Friday)", desc: "36,000 Tokens + 100 Stamina Rolls + 25 BF Tickets + Code (+450 Free Tokens)", price: 203.00, oldPrice: null, limit: 99, tokens: 36450 },
       { id: "bf-tk-b", category: "first-time", name: "Tokens Pack B (Black Friday)", desc: "17,000 Tokens + 40 Stamina Rolls + 13 BF Tickets + Code", price: 102.00, oldPrice: null, limit: 99, tokens: 17000 },
       { id: "bf-tk-c", category: "first-time", name: "Tokens Pack C (Black Friday)", desc: "6,500 Tokens + 20 Stamina Rolls + 5 BF Tickets + Code", price: 44.00, oldPrice: null, limit: 99, tokens: 6500 },
@@ -38,9 +38,9 @@
       { id: "ar-lg", category: "arena", name: "Large Arena Pack", desc: "1,400 Arena Energy Capsules + 150 Big Energy Capsules + Arena Capsule Upgrade (+50 Energy) + Pet", price: 203.00, oldPrice: null, limit: 99, tokens: 0 },
 
       /* EMBLEMS */
-      { id: "em-1", category: "emblem", name: "Free -> Emblem", desc: "", price: 44.00, oldPrice: null, limit: 1, tokens: 2200 },
+      { id: "em-1", category: "emblem", name: "Free -> Emblem", desc: "", price: 44.00, oldPrice: null, limit: 1, tokens: 3200 },
       { id: "em-2", category: "emblem", name: "Emblem -> Emblem+", desc: "", price: 44.00, oldPrice: null, limit: 1, tokens: 0 },
-      { id: "em-3", category: "emblem", name: "Free -> Emblem+", desc: "", price: 88.00, oldPrice: null, limit: 1, tokens: 2200 },
+      { id: "em-3", category: "emblem", name: "Free -> Emblem+", desc: "", price: 88.00, oldPrice: null, limit: 1, tokens: 3200 },
 
       /* BATTLEPASS PACKAGES (SEASONS 1 - 22) */
       { id: "bp-s1", category: "battlepass", bpSeason: 1, name: "Battlepass Season 1", desc: "", price: 44.00, oldPrice: null, limit: 1, tokens: 255 },

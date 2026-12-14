@@ -188,6 +188,18 @@
             desc: "Mischievous raccoon dog familiar providing loyal combat support.",
             stats: "Pet Companion"
           }
+,
+          {
+            type: "Essential",
+            name: "Bag of Candy",
+            rarity: "Limited Item",
+            rarityColor: "text-orange-400 border-orange-500/40 bg-orange-950/20",
+            icon: "??",
+            imgKey: "halloween_candy_bag",
+            image: "",
+            desc: "Limited Purchase Bonus.<br><span class='text-zinc-400 leading-relaxed block mt-1'>� Chance: 50, 100, or 150 Tokens<br>� Rare Chance: Clan Weapon Soul, Clan Back Item Soul</span>",
+            stats: "Limited Bonus"
+          }
         ]
       },
       "lv-30": {
@@ -231,6 +243,7 @@
           {
             type: "Essential",
             name: "Jutsu Pill Bag",
+            qty: 5,
             rarity: "Consumable",
             rarityColor: "text-amber-300 border-amber-500/40 bg-amber-950/20",
             icon: "💊",
@@ -283,6 +296,18 @@
             desc: "An enchanted paper-folded panda companion bringing good fortune in combat.",
             stats: "Pet Companion"
           }
+,
+          {
+            type: "Essential",
+            name: "Bag of Candy",
+            rarity: "Limited Item",
+            rarityColor: "text-orange-400 border-orange-500/40 bg-orange-950/20",
+            icon: "??",
+            imgKey: "halloween_candy_bag",
+            image: "",
+            desc: "Limited Purchase Bonus.<br><span class='text-zinc-400 leading-relaxed block mt-1'>� Chance: 50, 100, or 150 Tokens<br>� Rare Chance: Clan Weapon Soul, Clan Back Item Soul</span>",
+            stats: "Limited Bonus"
+          }
         ]
       },
       "lv-40": {
@@ -326,6 +351,7 @@
           {
             type: "Essential",
             name: "Sage Talent Pill",
+            qty: 10,
             rarity: "Consumable",
             rarityColor: "text-amber-300 border-amber-500/40 bg-amber-950/20",
             icon: "💊",
@@ -337,6 +363,7 @@
           {
             type: "Essential",
             name: "Taijutsu Upgrade Pill",
+            qty: 5,
             rarity: "Consumable",
             rarityColor: "text-emerald-400 border-emerald-500/40 bg-emerald-950/20",
             icon: "💊",
@@ -377,6 +404,18 @@
             image: "",
             desc: "Ethereal will-o'-the-wisps floating around the master, confounding opponents.",
             stats: "Pet Companion"
+          }
+,
+          {
+            type: "Essential",
+            name: "Bag of Candy",
+            rarity: "Limited Item",
+            rarityColor: "text-orange-400 border-orange-500/40 bg-orange-950/20",
+            icon: "??",
+            imgKey: "halloween_candy_bag",
+            image: "",
+            desc: "Limited Purchase Bonus.<br><span class='text-zinc-400 leading-relaxed block mt-1'>� Chance: 50, 100, or 150 Tokens<br>� Rare Chance: Clan Weapon Soul, Clan Back Item Soul</span>",
+            stats: "Limited Bonus"
           }
         ]
       },
@@ -421,6 +460,7 @@
           {
             type: "Essential",
             name: "Jonin Magatama Fukubukuro",
+            qty: 3,
             rarity: "Item Bundle",
             rarityColor: "text-purple-400 border-purple-500/40 bg-purple-950/20",
             icon: "🎁",
@@ -432,6 +472,7 @@
           {
             type: "Essential",
             name: "Dragon Coin",
+            qty: 100,
             rarity: "Consumable",
             rarityColor: "text-amber-300 border-amber-500/40 bg-amber-950/20",
             icon: "🪙",
@@ -472,6 +513,18 @@
             image: "",
             desc: "A spirited primate monarch companion who fights valiantly at your side.",
             stats: "Pet Companion"
+          }
+,
+          {
+            type: "Essential",
+            name: "Bag of Candy",
+            rarity: "Limited Item",
+            rarityColor: "text-orange-400 border-orange-500/40 bg-orange-950/20",
+            icon: "??",
+            imgKey: "halloween_candy_bag",
+            image: "",
+            desc: "Limited Purchase Bonus.<br><span class='text-zinc-400 leading-relaxed block mt-1'>� Chance: 50, 100, or 150 Tokens<br>� Rare Chance: Clan Weapon Soul, Clan Back Item Soul</span>",
+            stats: "Limited Bonus"
           }
         ]
       },
@@ -549,6 +602,7 @@
           {
             type: "Essential",
             name: "Big Energy Capsule Bag",
+            qty: 15,
             rarity: "Consumable",
             rarityColor: "text-amber-300 border-amber-500/40 bg-amber-950/20",
             icon: "🎒",
@@ -567,6 +621,18 @@
             image: "",
             desc: "Swift aerial bird of prey companion tracking opponents from above.",
             stats: "Pet Companion"
+          }
+,
+          {
+            type: "Essential",
+            name: "Bag of Candy",
+            rarity: "Limited Item",
+            rarityColor: "text-orange-400 border-orange-500/40 bg-orange-950/20",
+            icon: "??",
+            imgKey: "halloween_candy_bag",
+            image: "",
+            desc: "Limited Purchase Bonus.<br><span class='text-zinc-400 leading-relaxed block mt-1'>� Chance: 50, 100, or 150 Tokens<br>� Rare Chance: Clan Weapon Soul, Clan Back Item Soul</span>",
+            stats: "Limited Bonus"
           }
         ]
       },
@@ -611,6 +677,7 @@
           {
             type: "Essential",
             name: "Energy Upgrade Capsule Bag",
+            qty: 2,
             rarity: "Consumable",
             rarityColor: "text-amber-300 border-amber-500/40 bg-amber-950/20",
             icon: "🎒",
@@ -644,6 +711,7 @@
           {
             type: "Essential",
             name: "Ultra Pet Essence",
+            qty: 50,
             rarity: "Consumable",
             rarityColor: "text-purple-400 border-purple-500/40 bg-purple-950/20",
             icon: "🧪",
@@ -662,6 +730,18 @@
             image: "",
             desc: "Goated PVP pet. Widely considered an essential top-tier beast for competitive duels, offering exceptional debuff pressure, disruptive control, and clutch utility to dominate turn tempo against tough opponents.",
             stats: "Top-Tier PvP Pet Companion"
+          }
+,
+          {
+            type: "Essential",
+            name: "Bag of Candy",
+            rarity: "Limited Item",
+            rarityColor: "text-orange-400 border-orange-500/40 bg-orange-950/20",
+            icon: "??",
+            imgKey: "halloween_candy_bag",
+            image: "",
+            desc: "Limited Purchase Bonus.<br><span class='text-zinc-400 leading-relaxed block mt-1'>� Chance: 50, 100, or 150 Tokens<br>� Rare Chance: Clan Weapon Soul, Clan Back Item Soul</span>",
+            stats: "Limited Bonus"
           }
         ]
       },
@@ -706,6 +786,7 @@
           {
             type: "Essential",
             name: "Legendary Taijutsu Upgrade Pill",
+            qty: 10,
             rarity: "Consumable",
             rarityColor: "text-emerald-400 border-emerald-500/40 bg-emerald-950/20",
             icon: "💊",
@@ -739,6 +820,7 @@
           {
             type: "Essential",
             name: "Legendary Genjutsu Upgrade Pill",
+            qty: 10,
             rarity: "Consumable",
             rarityColor: "text-purple-400 border-purple-500/40 bg-purple-950/20",
             icon: "💊",
@@ -757,6 +839,18 @@
             image: "",
             desc: "Festive Kyubi spirit familiar providing mythical fox chakra support.",
             stats: "Pet Companion"
+          }
+,
+          {
+            type: "Essential",
+            name: "Bag of Candy",
+            rarity: "Limited Item",
+            rarityColor: "text-orange-400 border-orange-500/40 bg-orange-950/20",
+            icon: "??",
+            imgKey: "halloween_candy_bag",
+            image: "",
+            desc: "Limited Purchase Bonus.<br><span class='text-zinc-400 leading-relaxed block mt-1'>� Chance: 50, 100, or 150 Tokens<br>� Rare Chance: Clan Weapon Soul, Clan Back Item Soul</span>",
+            stats: "Limited Bonus"
           }
         ]
       },
@@ -834,6 +928,7 @@
           {
             type: "Essential",
             name: "Big Energy Capsule Bag",
+            qty: 20,
             rarity: "Consumable",
             rarityColor: "text-amber-300 border-amber-500/40 bg-amber-950/20",
             icon: "🎒",
@@ -852,6 +947,18 @@
             image: "",
             desc: "Fierce mythical kirin beast providing exceptional PvP combat prowess, pressure, and defense.",
             stats: "Elite PvP Pet Companion"
+          }
+,
+          {
+            type: "Essential",
+            name: "Bag of Candy",
+            rarity: "Limited Item",
+            rarityColor: "text-orange-400 border-orange-500/40 bg-orange-950/20",
+            icon: "??",
+            imgKey: "halloween_candy_bag",
+            image: "",
+            desc: "Limited Purchase Bonus.<br><span class='text-zinc-400 leading-relaxed block mt-1'>� Chance: 50, 100, or 150 Tokens<br>� Rare Chance: Clan Weapon Soul, Clan Back Item Soul</span>",
+            stats: "Limited Bonus"
           }
         ]
       },
@@ -929,6 +1036,7 @@
           {
             type: "Essential",
             name: "Big Energy Capsule Bag",
+            qty: 25,
             rarity: "Consumable",
             rarityColor: "text-amber-300 border-amber-500/40 bg-amber-950/20",
             icon: "🎒",
@@ -947,6 +1055,18 @@
             image: "",
             desc: "Legendary Ten-Tails tempest avatar delivering fierce windstorm onslaughts and battlefield command.",
             stats: "Supreme Ten-Tails Pet Companion"
+          }
+,
+          {
+            type: "Essential",
+            name: "Bag of Candy",
+            rarity: "Limited Item",
+            rarityColor: "text-orange-400 border-orange-500/40 bg-orange-950/20",
+            icon: "??",
+            imgKey: "halloween_candy_bag",
+            image: "",
+            desc: "Limited Purchase Bonus.<br><span class='text-zinc-400 leading-relaxed block mt-1'>� Chance: 50, 100, or 150 Tokens<br>� Rare Chance: Clan Weapon Soul, Clan Back Item Soul</span>",
+            stats: "Limited Bonus"
           }
         ]
       },
@@ -1012,11 +1132,22 @@
           },
           {
             type: "Hairstyle",
-            name: "Salvation Style",
+            name: "Salvation Style (Male Hairstyle)",
             rarity: "Hairstyle",
             rarityColor: "text-pink-400 border-pink-500/40 bg-pink-950/20",
             icon: "💇",
             imgKey: "halloween_hairstyle",
+            image: "",
+            desc: "Exclusive Halloween themed hairstyle evoking mysterious lunar grace.",
+            stats: ""
+          },
+          {
+            type: "Hairstyle",
+            name: "Salvation Style (Female Hairstyle)",
+            rarity: "Hairstyle",
+            rarityColor: "text-pink-400 border-pink-500/40 bg-pink-950/20",
+            icon: "💇‍♀️",
+            imgKey: "halloween_hairstyle2",
             image: "",
             desc: "Exclusive Halloween themed hairstyle evoking mysterious lunar grace.",
             stats: ""
@@ -1137,6 +1268,615 @@
             image: "",
             desc: "Increases user's accuracy by 1%. Poisons target's 1% HP with every successful weapon attack for 2 turns.",
             stats: "+1% Accuracy • 1% Poison (2T)"
+          },
+          {
+            type: "Essential",
+            name: "Bag of Candy",
+            rarity: "Limited Item",
+            rarityColor: "text-orange-400 border-orange-500/40 bg-orange-950/20",
+            icon: "🍬",
+            imgKey: "halloween_candy_bag",
+            image: "",
+            desc: "Limited Purchase Bonus.<br><span class='text-zinc-400 leading-relaxed block mt-1'>• Chance: 50, 100, or 150 Tokens<br>• Rare Chance: Clan Weapon Soul, Clan Back Item Soul</span>",
+            stats: "Limited Bonus"
+          }
+        ]
+      },
+      "bf-tk-a": {
+        title: "Tokens Pack A (Black Friday)",
+        tokens: 36000,
+        items: [
+          {
+            type: "Consumable",
+            name: "Stamina Roll",
+            qty: 100,
+            rarity: "Consumable",
+            rarityColor: "text-sky-300 border-sky-500/40 bg-sky-950/40",
+            icon: "⚡",
+            imgKey: "stamina_roll",
+            desc: "Restores stamina for missions and events."
+          },
+          {
+            type: "Event",
+            name: "Black Friday Ticket",
+            qty: 25,
+            rarity: "Event",
+            rarityColor: "text-amber-300 border-amber-500/40 bg-amber-950/40",
+            icon: "🎟️",
+            imgKey: "black_friday_ticket",
+            desc: "In-game reward exchange ticket for Black Friday."
+          },
+          {
+            type: "Essential",
+            name: "Bag of Candy",
+            qty: 1,
+            rarity: "Limited Item",
+            rarityColor: "text-orange-400 border-orange-500/40 bg-orange-950/20",
+            icon: "🍬",
+            imgKey: "halloween_candy_bag",
+            desc: "Limited Purchase Bonus.<br><span class='text-zinc-400 leading-relaxed block mt-1'>• Chance: 50, 100, or 150 Tokens<br>• Rare Chance: Clan Weapon Soul, Clan Back Item Soul</span>"
+          },
+          {
+            type: "Currency",
+            name: "450 Free Tokens",
+            qty: 450,
+            rarity: "Bonus",
+            rarityColor: "text-amber-300 border-amber-500/40 bg-amber-950/50",
+            icon: "🪙",
+            imgKey: "token_coin",
+            desc: "Bonus Free Tokens included in this package."
+          }
+        ]
+      },
+      "bf-tk-b": {
+        title: "Tokens Pack B (Black Friday)",
+        tokens: 17000,
+        items: [
+          {
+            type: "Consumable",
+            name: "Stamina Roll",
+            qty: 40,
+            rarity: "Consumable",
+            rarityColor: "text-sky-300 border-sky-500/40 bg-sky-950/40",
+            icon: "⚡",
+            imgKey: "stamina_roll",
+            desc: "Restores stamina for missions and events."
+          },
+          {
+            type: "Event",
+            name: "Black Friday Ticket",
+            qty: 13,
+            rarity: "Event",
+            rarityColor: "text-amber-300 border-amber-500/40 bg-amber-950/40",
+            icon: "🎟️",
+            imgKey: "black_friday_ticket",
+            desc: "In-game reward exchange ticket for Black Friday."
+          },
+          {
+            type: "Essential",
+            name: "Bag of Candy",
+            qty: 1,
+            rarity: "Limited Item",
+            rarityColor: "text-orange-400 border-orange-500/40 bg-orange-950/20",
+            icon: "🍬",
+            imgKey: "halloween_candy_bag",
+            desc: "Limited Purchase Bonus.<br><span class='text-zinc-400 leading-relaxed block mt-1'>• Chance: 50, 100, or 150 Tokens<br>• Rare Chance: Clan Weapon Soul, Clan Back Item Soul</span>"
+          }
+        ]
+      },
+      "bf-tk-c": {
+        title: "Tokens Pack C (Black Friday)",
+        tokens: 6500,
+        items: [
+          {
+            type: "Consumable",
+            name: "Stamina Roll",
+            qty: 20,
+            rarity: "Consumable",
+            rarityColor: "text-sky-300 border-sky-500/40 bg-sky-950/40",
+            icon: "⚡",
+            imgKey: "stamina_roll",
+            desc: "Restores stamina for missions and events."
+          },
+          {
+            type: "Event",
+            name: "Black Friday Ticket",
+            qty: 5,
+            rarity: "Event",
+            rarityColor: "text-amber-300 border-amber-500/40 bg-amber-950/40",
+            icon: "🎟️",
+            imgKey: "black_friday_ticket",
+            desc: "In-game reward exchange ticket for Black Friday."
+          },
+          {
+            type: "Essential",
+            name: "Bag of Candy",
+            qty: 1,
+            rarity: "Limited Item",
+            rarityColor: "text-orange-400 border-orange-500/40 bg-orange-950/20",
+            icon: "🍬",
+            imgKey: "halloween_candy_bag",
+            desc: "Limited Purchase Bonus.<br><span class='text-zinc-400 leading-relaxed block mt-1'>• Chance: 50, 100, or 150 Tokens<br>• Rare Chance: Clan Weapon Soul, Clan Back Item Soul</span>"
+          }
+        ]
+      },
+      "bf-tk-d": {
+        title: "Tokens Pack D (Black Friday)",
+        tokens: 3200,
+        items: [
+          {
+            type: "Event",
+            name: "Black Friday Ticket",
+            qty: 3,
+            rarity: "Event",
+            rarityColor: "text-amber-300 border-amber-500/40 bg-amber-950/40",
+            icon: "🎟️",
+            imgKey: "black_friday_ticket",
+            desc: "In-game reward exchange ticket for Black Friday."
+          },
+          {
+            type: "Essential",
+            name: "Bag of Candy",
+            qty: 1,
+            rarity: "Limited Item",
+            rarityColor: "text-orange-400 border-orange-500/40 bg-orange-950/20",
+            icon: "🍬",
+            imgKey: "halloween_candy_bag",
+            desc: "Limited Purchase Bonus.<br><span class='text-zinc-400 leading-relaxed block mt-1'>• Chance: 50, 100, or 150 Tokens<br>• Rare Chance: Clan Weapon Soul, Clan Back Item Soul</span>"
+          }
+        ]
+      },
+      "bf-tk-e": {
+        title: "Tokens Pack E (Black Friday)",
+        tokens: 450,
+        items: [
+          {
+            type: "Event",
+            name: "Black Friday Ticket",
+            qty: 1,
+            rarity: "Event",
+            rarityColor: "text-amber-300 border-amber-500/40 bg-amber-950/40",
+            icon: "🎟️",
+            imgKey: "black_friday_ticket",
+            desc: "In-game reward exchange ticket for Black Friday."
+          }
+        ]
+      },
+      "bf-mc-a": {
+        title: "Market Coins Pack A (Black Friday)",
+        items: [
+          {
+            type: "Currency",
+            name: "36,000 Market Coins",
+            qty: 36000,
+            rarity: "Currency",
+            rarityColor: "text-violet-300 border-violet-500/40 bg-violet-950/40",
+            icon: "🪙",
+            imgKey: "market_coin",
+            desc: "In-game Market Coins included in this package."
+          },
+          {
+            type: "Consumable",
+            name: "Stamina Roll",
+            qty: 100,
+            rarity: "Consumable",
+            rarityColor: "text-sky-300 border-sky-500/40 bg-sky-950/40",
+            icon: "⚡",
+            imgKey: "stamina_roll",
+            desc: "Restores stamina for missions and events."
+          },
+          {
+            type: "Event",
+            name: "Black Friday Ticket",
+            qty: 25,
+            rarity: "Event",
+            rarityColor: "text-amber-300 border-amber-500/40 bg-amber-950/40",
+            icon: "🎟️",
+            imgKey: "black_friday_ticket",
+            desc: "In-game reward exchange ticket for Black Friday."
+          },
+          {
+            type: "Essential",
+            name: "Bag of Candy",
+            qty: 1,
+            rarity: "Limited Item",
+            rarityColor: "text-orange-400 border-orange-500/40 bg-orange-950/20",
+            icon: "🍬",
+            imgKey: "halloween_candy_bag",
+            desc: "Limited Purchase Bonus.<br><span class='text-zinc-400 leading-relaxed block mt-1'>• Chance: 50, 100, or 150 Tokens<br>• Rare Chance: Clan Weapon Soul, Clan Back Item Soul</span>"
+          },
+          {
+            type: "Currency",
+            name: "450 Free Tokens",
+            qty: 450,
+            rarity: "Bonus",
+            rarityColor: "text-amber-300 border-amber-500/40 bg-amber-950/50",
+            icon: "🪙",
+            imgKey: "token_coin",
+            desc: "Bonus Free Tokens included in this package."
+          }
+        ]
+      },
+      "bf-mc-b": {
+        title: "Market Coins Pack B (Black Friday)",
+        items: [
+          {
+            type: "Currency",
+            name: "17,000 Market Coins",
+            qty: 17000,
+            rarity: "Currency",
+            rarityColor: "text-violet-300 border-violet-500/40 bg-violet-950/40",
+            icon: "🪙",
+            imgKey: "market_coin",
+            desc: "In-game Market Coins included in this package."
+          },
+          {
+            type: "Consumable",
+            name: "Stamina Roll",
+            qty: 40,
+            rarity: "Consumable",
+            rarityColor: "text-sky-300 border-sky-500/40 bg-sky-950/40",
+            icon: "⚡",
+            imgKey: "stamina_roll",
+            desc: "Restores stamina for missions and events."
+          },
+          {
+            type: "Event",
+            name: "Black Friday Ticket",
+            qty: 13,
+            rarity: "Event",
+            rarityColor: "text-amber-300 border-amber-500/40 bg-amber-950/40",
+            icon: "🎟️",
+            imgKey: "black_friday_ticket",
+            desc: "In-game reward exchange ticket for Black Friday."
+          },
+          {
+            type: "Essential",
+            name: "Bag of Candy",
+            qty: 1,
+            rarity: "Limited Item",
+            rarityColor: "text-orange-400 border-orange-500/40 bg-orange-950/20",
+            icon: "🍬",
+            imgKey: "halloween_candy_bag",
+            desc: "Limited Purchase Bonus.<br><span class='text-zinc-400 leading-relaxed block mt-1'>• Chance: 50, 100, or 150 Tokens<br>• Rare Chance: Clan Weapon Soul, Clan Back Item Soul</span>"
+          }
+        ]
+      },
+      "bf-mc-c": {
+        title: "Market Coins Pack C (Black Friday)",
+        items: [
+          {
+            type: "Currency",
+            name: "6,500 Market Coins",
+            qty: 6500,
+            rarity: "Currency",
+            rarityColor: "text-violet-300 border-violet-500/40 bg-violet-950/40",
+            icon: "🪙",
+            imgKey: "market_coin",
+            desc: "In-game Market Coins included in this package."
+          },
+          {
+            type: "Consumable",
+            name: "Stamina Roll",
+            qty: 20,
+            rarity: "Consumable",
+            rarityColor: "text-sky-300 border-sky-500/40 bg-sky-950/40",
+            icon: "⚡",
+            imgKey: "stamina_roll",
+            desc: "Restores stamina for missions and events."
+          },
+          {
+            type: "Event",
+            name: "Black Friday Ticket",
+            qty: 5,
+            rarity: "Event",
+            rarityColor: "text-amber-300 border-amber-500/40 bg-amber-950/40",
+            icon: "🎟️",
+            imgKey: "black_friday_ticket",
+            desc: "In-game reward exchange ticket for Black Friday."
+          },
+          {
+            type: "Essential",
+            name: "Bag of Candy",
+            qty: 1,
+            rarity: "Limited Item",
+            rarityColor: "text-orange-400 border-orange-500/40 bg-orange-950/20",
+            icon: "🍬",
+            imgKey: "halloween_candy_bag",
+            desc: "Limited Purchase Bonus.<br><span class='text-zinc-400 leading-relaxed block mt-1'>• Chance: 50, 100, or 150 Tokens<br>• Rare Chance: Clan Weapon Soul, Clan Back Item Soul</span>"
+          }
+        ]
+      },
+      "bf-mc-d": {
+        title: "Market Coins Pack D (Black Friday)",
+        items: [
+          {
+            type: "Currency",
+            name: "3,200 Market Coins",
+            qty: 3200,
+            rarity: "Currency",
+            rarityColor: "text-violet-300 border-violet-500/40 bg-violet-950/40",
+            icon: "🪙",
+            imgKey: "market_coin",
+            desc: "In-game Market Coins included in this package."
+          },
+          {
+            type: "Event",
+            name: "Black Friday Ticket",
+            qty: 3,
+            rarity: "Event",
+            rarityColor: "text-amber-300 border-amber-500/40 bg-amber-950/40",
+            icon: "🎟️",
+            imgKey: "black_friday_ticket",
+            desc: "In-game reward exchange ticket for Black Friday."
+          },
+          {
+            type: "Essential",
+            name: "Bag of Candy",
+            qty: 1,
+            rarity: "Limited Item",
+            rarityColor: "text-orange-400 border-orange-500/40 bg-orange-950/20",
+            icon: "🍬",
+            imgKey: "halloween_candy_bag",
+            desc: "Limited Purchase Bonus.<br><span class='text-zinc-400 leading-relaxed block mt-1'>• Chance: 50, 100, or 150 Tokens<br>• Rare Chance: Clan Weapon Soul, Clan Back Item Soul</span>"
+          }
+        ]
+      },
+      "bf-mc-e": {
+        title: "Market Coins Pack E (Black Friday)",
+        items: [
+          {
+            type: "Currency",
+            name: "450 Market Coins",
+            qty: 450,
+            rarity: "Currency",
+            rarityColor: "text-violet-300 border-violet-500/40 bg-violet-950/40",
+            icon: "🪙",
+            imgKey: "market_coin",
+            desc: "In-game Market Coins included in this package."
+          },
+          {
+            type: "Event",
+            name: "Black Friday Ticket",
+            qty: 1,
+            rarity: "Event",
+            rarityColor: "text-amber-300 border-amber-500/40 bg-amber-950/40",
+            icon: "🎟️",
+            imgKey: "black_friday_ticket",
+            desc: "In-game reward exchange ticket for Black Friday."
+          }
+        ]
+      },
+      "cl-sm": {
+        title: "Small Clan Pack",
+        items: [
+          {
+            type: "Consumable",
+            name: "Stamina Roll",
+            qty: 150,
+            rarity: "Consumable",
+            rarityColor: "text-sky-300 border-sky-500/40 bg-sky-950/40",
+            icon: "⚡",
+            imgKey: "stamina_roll",
+            desc: "Restores stamina for clan battles and missions."
+          },
+          {
+            type: "Consumable",
+            name: "Twin Stamina Roll",
+            qty: 75,
+            rarity: "Consumable",
+            rarityColor: "text-cyan-300 border-cyan-500/40 bg-cyan-950/40",
+            icon: "⚡",
+            imgKey: "twin_stamina_roll",
+            desc: "Double stamina roll for clan battles and events."
+          },
+          {
+            type: "Essential",
+            name: "Bag of Candy",
+            qty: 1,
+            rarity: "Limited Item",
+            rarityColor: "text-orange-400 border-orange-500/40 bg-orange-950/20",
+            icon: "🍬",
+            imgKey: "halloween_candy_bag",
+            desc: "Limited Purchase Bonus.<br><span class='text-zinc-400 leading-relaxed block mt-1'>• Chance: 50, 100, or 150 Tokens<br>• Rare Chance: Clan Weapon Soul, Clan Back Item Soul</span>"
+          }
+        ]
+      },
+      "cl-md": {
+        title: "Medium Clan Pack",
+        items: [
+          {
+            type: "Consumable",
+            name: "Stamina Roll",
+            qty: 500,
+            rarity: "Consumable",
+            rarityColor: "text-sky-300 border-sky-500/40 bg-sky-950/40",
+            icon: "⚡",
+            imgKey: "stamina_roll",
+            desc: "Restores stamina for clan battles and missions."
+          },
+          {
+            type: "Consumable",
+            name: "Twin Stamina Roll",
+            qty: 50,
+            rarity: "Consumable",
+            rarityColor: "text-cyan-300 border-cyan-500/40 bg-cyan-950/40",
+            icon: "⚡",
+            imgKey: "twin_stamina_roll",
+            desc: "Double stamina roll for clan battles and events."
+          },
+          {
+            type: "Essential",
+            name: "Bag of Candy",
+            qty: 1,
+            rarity: "Limited Item",
+            rarityColor: "text-orange-400 border-orange-500/40 bg-orange-950/20",
+            icon: "🍬",
+            imgKey: "halloween_candy_bag",
+            desc: "Limited Purchase Bonus.<br><span class='text-zinc-400 leading-relaxed block mt-1'>• Chance: 50, 100, or 150 Tokens<br>• Rare Chance: Clan Weapon Soul, Clan Back Item Soul</span>"
+          }
+        ]
+      },
+      "cl-lg": {
+        title: "Large Clan Pack",
+        items: [
+          {
+            type: "Consumable",
+            name: "Stamina Roll",
+            qty: 3000,
+            rarity: "Consumable",
+            rarityColor: "text-sky-300 border-sky-500/40 bg-sky-950/40",
+            icon: "⚡",
+            imgKey: "stamina_roll",
+            desc: "Restores stamina for clan battles and missions."
+          },
+          {
+            type: "Consumable",
+            name: "Twin Stamina Roll",
+            qty: 275,
+            rarity: "Consumable",
+            rarityColor: "text-cyan-300 border-cyan-500/40 bg-cyan-950/40",
+            icon: "⚡",
+            imgKey: "twin_stamina_roll",
+            desc: "Double stamina roll for clan battles and events."
+          },
+          {
+            type: "Essential",
+            name: "Clan Upgrade Capsule",
+            qty: 1,
+            rarity: "Clan Item",
+            rarityColor: "text-amber-300 border-amber-500/40 bg-amber-950/40",
+            icon: "💊",
+            imgKey: "clan_upgrade_capsule",
+            desc: "Grants +50 Energy for clan upgrades."
+          },
+          {
+            type: "Essential",
+            name: "Bag of Candy",
+            qty: 1,
+            rarity: "Limited Item",
+            rarityColor: "text-orange-400 border-orange-500/40 bg-orange-950/20",
+            icon: "🍬",
+            imgKey: "halloween_candy_bag",
+            desc: "Limited Purchase Bonus.<br><span class='text-zinc-400 leading-relaxed block mt-1'>• Chance: 50, 100, or 150 Tokens<br>• Rare Chance: Clan Weapon Soul, Clan Back Item Soul</span>"
+          }
+        ]
+      },
+      "em-1": {
+        title: "Free -> Emblem",
+        tokens: 3200,
+        items: [
+          {
+            type: "Emblem",
+            name: "Normal Emblem",
+            qty: 1,
+            rarity: "Emblem",
+            rarityColor: "text-amber-300 border-amber-500/40 bg-amber-950/40",
+            icon: "🔰",
+            imgKey: "normal_emblem",
+            desc: "Unlocks Normal Emblem status."
+          },
+          {
+            type: "Event",
+            name: "Black Friday Ticket",
+            qty: 10,
+            rarity: "Event",
+            rarityColor: "text-amber-300 border-amber-500/40 bg-amber-950/40",
+            icon: "🎟️",
+            imgKey: "black_friday_ticket",
+            desc: "In-game reward exchange ticket for Black Friday."
+          },
+          {
+            type: "Essential",
+            name: "Bag of Candy",
+            qty: 1,
+            rarity: "Limited Item",
+            rarityColor: "text-orange-400 border-orange-500/40 bg-orange-950/20",
+            icon: "🍬",
+            imgKey: "halloween_candy_bag",
+            desc: "Limited Purchase Bonus.<br><span class='text-zinc-400 leading-relaxed block mt-1'>• Chance: 50, 100, or 150 Tokens<br>• Rare Chance: Clan Weapon Soul, Clan Back Item Soul</span>"
+          }
+        ]
+      },
+      "em-2": {
+        title: "Emblem -> Emblem+",
+        items: [
+          {
+            type: "Emblem",
+            name: "Normal Emblem",
+            qty: 1,
+            rarity: "From",
+            rarityColor: "text-zinc-300 border-zinc-600/40 bg-zinc-900/40",
+            icon: "🔰",
+            imgKey: "normal_emblem",
+            desc: "Requires existing Normal Emblem."
+          },
+          { isArrow: true },
+          {
+            type: "Emblem",
+            name: "Emblem Plus",
+            qty: 1,
+            rarity: "Upgrade",
+            rarityColor: "text-amber-300 border-amber-500/40 bg-amber-950/40",
+            icon: "⭐",
+            imgKey: "emblem_plus",
+            desc: "Upgrades Normal Emblem to Emblem Plus."
+          },
+          {
+            type: "Essential",
+            name: "Bag of Candy",
+            qty: 1,
+            rarity: "Limited Item",
+            rarityColor: "text-orange-400 border-orange-500/40 bg-orange-950/20",
+            icon: "🍬",
+            imgKey: "halloween_candy_bag",
+            desc: "Limited Purchase Bonus.<br><span class='text-zinc-400 leading-relaxed block mt-1'>• Chance: 50, 100, or 150 Tokens<br>• Rare Chance: Clan Weapon Soul, Clan Back Item Soul</span>"
+          },
+          {
+            type: "Event",
+            name: "Black Friday Ticket",
+            qty: 10,
+            rarity: "Event",
+            rarityColor: "text-amber-300 border-amber-500/40 bg-amber-950/40",
+            icon: "🎟️",
+            imgKey: "black_friday_ticket",
+            desc: "In-game reward exchange ticket for Black Friday."
+          }
+        ]
+      },
+      "em-3": {
+        title: "Free -> Emblem+",
+        tokens: 3200,
+        items: [
+          {
+            type: "Emblem",
+            name: "Emblem Plus",
+            qty: 1,
+            rarity: "Emblem+",
+            rarityColor: "text-amber-300 border-amber-500/40 bg-amber-950/40",
+            icon: "⭐",
+            imgKey: "emblem_plus",
+            desc: "Unlocks Emblem Plus status directly."
+          },
+          {
+            type: "Essential",
+            name: "Bag of Candy",
+            qty: 1,
+            rarity: "Limited Item",
+            rarityColor: "text-orange-400 border-orange-500/40 bg-orange-950/20",
+            icon: "🍬",
+            imgKey: "halloween_candy_bag",
+            desc: "Limited Purchase Bonus.<br><span class='text-zinc-400 leading-relaxed block mt-1'>• Chance: 50, 100, or 150 Tokens<br>• Rare Chance: Clan Weapon Soul, Clan Back Item Soul</span>"
+          },
+          {
+            type: "Event",
+            name: "Black Friday Ticket",
+            qty: 20,
+            rarity: "Event",
+            rarityColor: "text-amber-300 border-amber-500/40 bg-amber-950/40",
+            icon: "🎟️",
+            imgKey: "black_friday_ticket",
+            desc: "In-game reward exchange ticket for Black Friday."
           }
         ]
       }
