@@ -1099,14 +1099,14 @@
           },
           {
             type: "Weapon",
-            name: "Halloween Weapon",
+            name: "Blade of Salvation",
             rarity: "Weapon",
             rarityColor: "text-rose-400 border-rose-500/40 bg-rose-950/20",
             icon: "🗡️",
             imgKey: "halloween_weapon",
             image: "",
-            desc: "Exclusive Halloween weapon infused with spectral moonlight and chaos.",
-            stats: "Level 80 Weapon"
+            desc: "Increases user's accuracy by 45%. Grants user 35% Chance to Inflict Chaos onto target for 1 turn with a successful weapon attack. Burns target's 8% HP, CP and SP for 2 turns with a successful weapon attack.",
+            stats: "Level 90 • 540 Damage"
           },
           {
             type: "Back Item",
