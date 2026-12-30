@@ -55,6 +55,7 @@
       "xmas_skill4": "assets/starter-pack/xmas/skill_1584.png",
       "xmas_essential1": "assets/starter-pack/xmas/essential_07.png",
       "xmas_essential2": "assets/starter-pack/xmas/essential_125.png",
+      "winter_spirit_pet": "assets/starter-pack/pet/Winter Spirit (V).png",
 
       // --- Lv20 Starter Pack ---
       "lv20_skill": "assets/starter-pack/lvl-20/lv20_skill.png",

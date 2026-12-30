@@ -1,17 +1,17 @@
 /* ---------------- CATALOG DATA ---------------- */
     const CATALOG = [
       /* CHRISTMAS / SPECIAL PACKAGES */
-      { id: "pkg-xmas", category: "first-time", name: "Christmas Package", desc: "2 Kinjutsu, 2 Skills, Weapon, Back Item, Clothing, Male & Female Hairstyles & 2 Essentials", price: 44.00, oldPrice: null, limit: 99, tokens: 0 },
+      { id: "pkg-xmas", category: "first-time", name: "Christmas Package", desc: "2 Kinjutsu, 2 Skills, Weapon, Back Item, Clothing, Male & Female Hairstyles & 2 Essentials", price: 88.00, oldPrice: null, limit: 99, tokens: 0 },
       { id: "pkg-thanksgiving", category: "first-time", name: "Thanksgiving Package", desc: "2 Skills, Weapon, Back Item, Accessory, Male & Female Hairstyles & Clothing", price: 44.00, oldPrice: null, limit: 99, tokens: 0 },
-      { id: "bf-tk-a", category: "first-time", name: "Tokens Pack A (Christmas)", desc: "36,000 Tokens + 100 Stamina Rolls + Code (+450 Free Tokens)", price: 203.00, oldPrice: null, limit: 99, tokens: 36450 },
-      { id: "bf-tk-b", category: "first-time", name: "Tokens Pack B (Christmas)", desc: "17,000 Tokens + 40 Stamina Rolls + Code", price: 102.00, oldPrice: null, limit: 99, tokens: 17000 },
-      { id: "bf-tk-c", category: "first-time", name: "Tokens Pack C (Christmas)", desc: "6,500 Tokens + 20 Stamina Rolls + Code", price: 44.00, oldPrice: null, limit: 99, tokens: 6500 },
-      { id: "bf-tk-d", category: "first-time", name: "Tokens Pack D (Christmas)", desc: "3,200 Tokens + Code", price: 23.00, oldPrice: null, limit: 99, tokens: 3200 },
+      { id: "bf-tk-a", category: "first-time", name: "Tokens Pack A (Christmas)", desc: "36,000 Tokens + 100 Stamina Rolls (+450 Free Tokens)", price: 203.00, oldPrice: null, limit: 99, tokens: 36450 },
+      { id: "bf-tk-b", category: "first-time", name: "Tokens Pack B (Christmas)", desc: "17,000 Tokens + 40 Stamina Rolls", price: 102.00, oldPrice: null, limit: 99, tokens: 17000 },
+      { id: "bf-tk-c", category: "first-time", name: "Tokens Pack C (Christmas)", desc: "6,500 Tokens + 20 Stamina Rolls", price: 44.00, oldPrice: null, limit: 99, tokens: 6500 },
+      { id: "bf-tk-d", category: "first-time", name: "Tokens Pack D (Christmas)", desc: "3,200 Tokens", price: 23.00, oldPrice: null, limit: 99, tokens: 3200 },
       { id: "bf-tk-e", category: "first-time", name: "Tokens Pack E (Christmas)", desc: "450 Tokens", price: 5.00, oldPrice: null, limit: 99, tokens: 450 },
-      { id: "bf-mc-a", category: "first-time", name: "Market Coins Pack A (Christmas)", desc: "36,000 Market Coins + 100 Stamina Rolls + Code (+450 Free Tokens)", price: 203.00, oldPrice: null, limit: 99, tokens: 36450 },
-      { id: "bf-mc-b", category: "first-time", name: "Market Coins Pack B (Christmas)", desc: "17,000 Market Coins + 40 Stamina Rolls + Code", price: 102.00, oldPrice: null, limit: 99, tokens: 17000 },
-      { id: "bf-mc-c", category: "first-time", name: "Market Coins Pack C (Christmas)", desc: "6,500 Market Coins + 20 Stamina Rolls + Code", price: 44.00, oldPrice: null, limit: 99, tokens: 6500 },
-      { id: "bf-mc-d", category: "first-time", name: "Market Coins Pack D (Christmas)", desc: "3,200 Market Coins + Code", price: 23.00, oldPrice: null, limit: 99, tokens: 3200 },
+      { id: "bf-mc-a", category: "first-time", name: "Market Coins Pack A (Christmas)", desc: "36,000 Market Coins + 100 Stamina Rolls (+450 Free Tokens)", price: 203.00, oldPrice: null, limit: 99, tokens: 36450 },
+      { id: "bf-mc-b", category: "first-time", name: "Market Coins Pack B (Christmas)", desc: "17,000 Market Coins + 40 Stamina Rolls", price: 102.00, oldPrice: null, limit: 99, tokens: 17000 },
+      { id: "bf-mc-c", category: "first-time", name: "Market Coins Pack C (Christmas)", desc: "6,500 Market Coins + 20 Stamina Rolls", price: 44.00, oldPrice: null, limit: 99, tokens: 6500 },
+      { id: "bf-mc-d", category: "first-time", name: "Market Coins Pack D (Christmas)", desc: "3,200 Market Coins", price: 23.00, oldPrice: null, limit: 99, tokens: 3200 },
       { id: "bf-mc-e", category: "first-time", name: "Market Coins Pack E (Christmas)", desc: "450 Market Coins", price: 5.00, oldPrice: null, limit: 99, tokens: 450 },
 
       /* TOKENS */

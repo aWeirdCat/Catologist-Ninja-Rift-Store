@@ -1080,6 +1080,16 @@
         "icon": "🪙",
         "imgKey": "token_coin",
         "desc": "Bonus Free Tokens included in this package."
+      },
+      {
+        "type": "Pet",
+        "name": "Winter Spirit (V)",
+        "qty": 1,
+        "rarity": "Pet",
+        "rarityColor": "text-cyan-300 border-cyan-500/40 bg-cyan-950/40",
+        "icon": "🐾",
+        "imgKey": "winter_spirit_pet",
+        "desc": "Exclusive Winter Spirit (V) pet included in this package."
       }
     ]
   },
@@ -1096,6 +1106,16 @@
         "icon": "⚡",
         "imgKey": "stamina_roll",
         "desc": "Restores stamina for missions and events."
+      },
+      {
+        "type": "Pet",
+        "name": "Winter Spirit (V)",
+        "qty": 1,
+        "rarity": "Pet",
+        "rarityColor": "text-cyan-300 border-cyan-500/40 bg-cyan-950/40",
+        "icon": "🐾",
+        "imgKey": "winter_spirit_pet",
+        "desc": "Exclusive Winter Spirit (V) pet included in this package."
       }
     ]
   },
@@ -1112,13 +1132,34 @@
         "icon": "⚡",
         "imgKey": "stamina_roll",
         "desc": "Restores stamina for missions and events."
+      },
+      {
+        "type": "Pet",
+        "name": "Winter Spirit (V)",
+        "qty": 1,
+        "rarity": "Pet",
+        "rarityColor": "text-cyan-300 border-cyan-500/40 bg-cyan-950/40",
+        "icon": "🐾",
+        "imgKey": "winter_spirit_pet",
+        "desc": "Exclusive Winter Spirit (V) pet included in this package."
       }
     ]
   },
   "bf-tk-d": {
     "title": "Tokens Pack D (Christmas)",
     "tokens": 3200,
-    "items": []
+    "items": [
+      {
+        "type": "Pet",
+        "name": "Winter Spirit (V)",
+        "qty": 1,
+        "rarity": "Pet",
+        "rarityColor": "text-cyan-300 border-cyan-500/40 bg-cyan-950/40",
+        "icon": "🐾",
+        "imgKey": "winter_spirit_pet",
+        "desc": "Exclusive Winter Spirit (V) pet included in this package."
+      }
+    ]
   },
   "bf-tk-e": {
     "title": "Tokens Pack E (Christmas)",
@@ -1157,6 +1198,16 @@
         "icon": "🪙",
         "imgKey": "token_coin",
         "desc": "Bonus Free Tokens included in this package."
+      },
+      {
+        "type": "Pet",
+        "name": "Winter Spirit (V)",
+        "qty": 1,
+        "rarity": "Pet",
+        "rarityColor": "text-cyan-300 border-cyan-500/40 bg-cyan-950/40",
+        "icon": "🐾",
+        "imgKey": "winter_spirit_pet",
+        "desc": "Exclusive Winter Spirit (V) pet included in this package."
       }
     ]
   },
@@ -1182,6 +1233,16 @@
         "icon": "⚡",
         "imgKey": "stamina_roll",
         "desc": "Restores stamina for missions and events."
+      },
+      {
+        "type": "Pet",
+        "name": "Winter Spirit (V)",
+        "qty": 1,
+        "rarity": "Pet",
+        "rarityColor": "text-cyan-300 border-cyan-500/40 bg-cyan-950/40",
+        "icon": "🐾",
+        "imgKey": "winter_spirit_pet",
+        "desc": "Exclusive Winter Spirit (V) pet included in this package."
       }
     ]
   },
@@ -1207,6 +1268,16 @@
         "icon": "⚡",
         "imgKey": "stamina_roll",
         "desc": "Restores stamina for missions and events."
+      },
+      {
+        "type": "Pet",
+        "name": "Winter Spirit (V)",
+        "qty": 1,
+        "rarity": "Pet",
+        "rarityColor": "text-cyan-300 border-cyan-500/40 bg-cyan-950/40",
+        "icon": "🐾",
+        "imgKey": "winter_spirit_pet",
+        "desc": "Exclusive Winter Spirit (V) pet included in this package."
       }
     ]
   },
@@ -1222,6 +1293,16 @@
         "icon": "🪙",
         "imgKey": "market_coin",
         "desc": "In-game Market Coins included in this package."
+      },
+      {
+        "type": "Pet",
+        "name": "Winter Spirit (V)",
+        "qty": 1,
+        "rarity": "Pet",
+        "rarityColor": "text-cyan-300 border-cyan-500/40 bg-cyan-950/40",
+        "icon": "🐾",
+        "imgKey": "winter_spirit_pet",
+        "desc": "Exclusive Winter Spirit (V) pet included in this package."
       }
     ]
   },
