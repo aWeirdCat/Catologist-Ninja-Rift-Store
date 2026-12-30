@@ -225,7 +225,7 @@ let currentPaletteMode = 'refined';
 
       // Update mobile category bar label & dot
       const mobileCatMeta = {
-        'first-time': { label: 'Black Friday', dot: 'bg-emerald-400' },
+        'first-time': { label: 'Christmas', dot: 'bg-emerald-400' },
         'clan': { label: 'Clan', dot: 'bg-teal-400' },
         'arena': { label: 'Arena', dot: 'bg-indigo-400' },
         'emblem': { label: 'Emblems', dot: 'bg-amber-400' },
@@ -434,7 +434,7 @@ let currentPaletteMode = 'refined';
     }
 
     function getBpPrice(season, tier) {
-      return tier === "Maxed" ? 66.00 : 44.00;
+      return tier === "Maxed" ? 16.50 : 11.00;
     }
 
     function buildBattlepassGrid() {

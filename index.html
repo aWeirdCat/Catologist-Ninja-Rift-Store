@@ -147,14 +147,14 @@
       <div class="flex flex-wrap items-center justify-center gap-2 py-1" id="category-tabs">
         <button type="button" onclick="switchCategory('first-time')" class="tab-btn active" data-cat="first-time">
           <span class="dot-indicator bg-emerald-400" id="dot-first-time"></span>
-          <span id="txt-cat-deals">Black Friday</span>
+          <span id="txt-cat-deals">Christmas</span>
         </button>
-        <button type="button" disabled class="tab-btn opacity-45 cursor-not-allowed pointer-events-none" data-cat="token" title="Disabled during Black Friday">
+        <button type="button" disabled class="tab-btn opacity-45 cursor-not-allowed pointer-events-none" data-cat="token" title="Disabled during Christmas">
           <span class="dot-indicator bg-zinc-500" id="dot-token"></span>
           <span>Tokens</span>
           <span class="px-1.5 py-0.2 rounded text-[9px] font-mono bg-zinc-800 text-zinc-400">Paused</span>
         </button>
-        <button type="button" disabled class="tab-btn opacity-45 cursor-not-allowed pointer-events-none" data-cat="marketcoins" title="Disabled during Black Friday">
+        <button type="button" disabled class="tab-btn opacity-45 cursor-not-allowed pointer-events-none" data-cat="marketcoins" title="Disabled during Christmas">
           <span class="dot-indicator bg-zinc-500" id="dot-marketcoins"></span>
           <span>Market Coins</span>
           <span class="px-1.5 py-0.2 rounded text-[9px] font-mono bg-zinc-800 text-zinc-400">Paused</span>
@@ -186,13 +186,12 @@
       </div>
     </div>
 
-    <!-- BLACK FRIDAY SALE BANNER -->
+    <!-- CHRISTMAS SALE BANNER -->
     <div id="first-time-banner" class="mt-2 mb-4 p-4 sm:p-5 rounded-xl bg-[#111116] border border-zinc-800 space-y-3">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <span class="px-2.5 py-0.5 rounded-md text-[11px] font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/20" id="txt-event-tag">
-          Black Friday Sale
+          Christmas Sale
         </span>
-        <span class="text-xs font-mono text-zinc-400 tabular-nums" id="txt-event-limit-note">1 BF = Black Friday ticket (in-game reward exchange)</span>
       </div>
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-mono tabular-nums">
         <div class="px-3.5 py-2.5 rounded-lg bg-[#0c0c10] border border-zinc-800/80 flex items-center justify-between">
@@ -205,7 +204,7 @@
         </div>
       </div>
       <p class="text-xs text-zinc-400 leading-relaxed" id="txt-event-announcement">
-        Tokens &amp; Market Coins categories are temporarily disabled during Black Friday.
+        Tokens &amp; Market Coins categories are temporarily disabled during Christmas.
       </p>
     </div>
 
@@ -583,7 +582,10 @@
       <!-- TIER SELECTOR TOGGLE (NORMAL VS MAXED) -->
       <div class="p-3 sm:p-4 rounded-2xl bg-[#111116] border border-surface-border">
         <div class="flex items-center justify-between text-xs mb-2">
-          <span class="font-semibold text-zinc-300 tracking-tight" id="txt-bp-tier-label">Select Battlepass Tier</span>
+          <div class="flex items-center gap-2">
+            <span class="font-semibold text-zinc-300 tracking-tight" id="txt-bp-tier-label">Select Battlepass Tier</span>
+            <span class="px-1.5 py-0.5 rounded-full text-[9px] font-mono font-bold bg-amber-500/20 text-amber-300 border border-amber-500/40">75% OFF</span>
+          </div>
           <span class="text-[11px] font-mono text-zinc-400 font-normal" id="txt-bp-tier-sub">Applies to all season cards below</span>
         </div>
         <div class="grid grid-cols-2 gap-2">
@@ -598,7 +600,7 @@
               </div>
               <div class="min-w-0">
                 <div class="text-xs font-bold text-white tracking-tight leading-tight">Normal Tier</div>
-                <div class="text-[9.5px] text-zinc-400 leading-tight truncate mt-0.5">Standard Pass (RM 44)</div>
+                <div class="text-[9.5px] text-zinc-400 leading-tight truncate mt-0.5">Standard Pass (<span class="line-through text-zinc-500">RM 44</span> <strong class="text-emerald-400">RM 11</strong>)</div>
               </div>
             </div>
           </button>
@@ -617,7 +619,7 @@
                   <span>Maxed Tier</span>
                   <span class="text-[8px] font-mono font-bold px-1 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30">MAX</span>
                 </div>
-                <div class="text-[9.5px] text-zinc-400 leading-tight truncate mt-0.5">Instant Max Lv (RM 66)</div>
+                <div class="text-[9.5px] text-zinc-400 leading-tight truncate mt-0.5">Instant Max Lv (<span class="line-through text-zinc-500">RM 66</span> <strong class="text-emerald-400">RM 16.50</strong>)</div>
               </div>
             </div>
           </button>
@@ -777,7 +779,7 @@
       <button type="button" onclick="toggleMobileCatMenu()" class="w-full flex items-center justify-between gap-2 py-1.5 px-3 rounded-lg bg-[#14141b] border border-zinc-800 hover:bg-zinc-900/80 transition active:scale-[0.99]">
         <span class="flex items-center gap-2">
           <span class="w-2 h-2 rounded-full bg-emerald-400" id="mobile-cat-dot"></span>
-          <span class="text-xs font-semibold text-white tracking-tight" id="mobile-cat-label">Black Friday</span>
+          <span class="text-xs font-semibold text-white tracking-tight" id="mobile-cat-label">Christmas</span>
         </span>
         <svg class="w-4 h-4 text-zinc-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
           <line x1="3" y1="6" x2="21" y2="6"></line>
@@ -789,7 +791,7 @@
       <!-- Mobile Category Upward Menu -->
       <div id="mobile-cat-menu" class="hidden absolute left-3 right-3 bottom-full mb-1.5 z-50 bg-[#14141b]/95 backdrop-blur-md border border-zinc-800 rounded-xl p-1.5 shadow-2xl grid grid-cols-2 gap-1.5">
         <button type="button" onclick="switchCategory('first-time'); closeMobileCatMenu();" data-mobile-cat="first-time" class="mobile-menu-item flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-medium text-white bg-zinc-800/80">
-          <span class="w-2 h-2 rounded-full bg-emerald-400"></span><span>Black Friday</span>
+          <span class="w-2 h-2 rounded-full bg-emerald-400"></span><span>Christmas</span>
         </button>
         <button type="button" disabled class="flex items-center justify-between px-3 py-2.5 rounded-lg text-xs font-medium text-zinc-500 bg-zinc-900/40 opacity-50 cursor-not-allowed">
           <span class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-zinc-500"></span><span>Tokens</span></span>
@@ -823,7 +825,7 @@
     <!-- MOBILE QUICK CATEGORY BAR (HIDDEN — REPLACED BY BOTTOM MENU) -->
     <div class="hidden border-b border-zinc-800/80 bg-[#0c0c11]/90 px-1 py-1">
       <div class="grid grid-cols-9 gap-0.5 text-center items-center" id="mobile-bottom-tabs">
-        <!-- 1. Black Friday -->
+        <!-- 1. Christmas -->
         <button 
           type="button" 
           onclick="switchCategory('first-time')" 
@@ -832,7 +834,7 @@
           <svg class="w-4 h-4 mb-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path>
           </svg>
-          <span class="text-[9px] font-semibold leading-tight truncate w-full">Black Friday</span>
+          <span class="text-[9px] font-semibold leading-tight truncate w-full">Christmas</span>
         </button>
 
         <!-- 2. Tokens (Disabled) -->

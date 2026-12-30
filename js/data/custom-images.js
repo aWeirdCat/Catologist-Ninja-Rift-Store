@@ -43,6 +43,19 @@
       "thanksgiving_hair_f": "assets/starter-pack/thanksgiving/hair_553_1.png",
       "thanksgiving_clothing": "assets/starter-pack/thanksgiving/set_1486_0.png",
 
+      // --- Christmas Package ---
+      "xmas_weapon": "assets/starter-pack/xmas/wpn_1827.png",
+      "xmas_back": "assets/starter-pack/xmas/back_942.png",
+      "xmas_clothing": "assets/starter-pack/xmas/set_1488_0.png",
+      "xmas_hair_m": "assets/starter-pack/xmas/hair_555_0.png",
+      "xmas_hair_f": "assets/starter-pack/xmas/hair_555_1.png",
+      "xmas_skill1": "assets/starter-pack/xmas/skill_4019.png",
+      "xmas_skill2": "assets/starter-pack/xmas/skill_4020.png",
+      "xmas_skill3": "assets/starter-pack/xmas/skill_1583.png",
+      "xmas_skill4": "assets/starter-pack/xmas/skill_1584.png",
+      "xmas_essential1": "assets/starter-pack/xmas/essential_07.png",
+      "xmas_essential2": "assets/starter-pack/xmas/essential_125.png",
+
       // --- Lv20 Starter Pack ---
       "lv20_skill": "assets/starter-pack/lvl-20/lv20_skill.png",
       "lv20_weapon": "assets/starter-pack/lvl-20/lv20_weapon.png",
